@@ -5,7 +5,8 @@ import { withTransaction } from '../database.mjs';
 export default async function api(request) {
   try {
     const identity = await getUser();
-    const user = identity?.confirmedAt && identity.email ? {
+    // getUser() ya verifica la sesión; confirmedAt puede faltar en sesiones OAuth/JWT.
+    const user = identity?.id && identity?.email ? {
       userId:identity.id,
       email:identity.email,
       displayName:identity.name || identity.email,
