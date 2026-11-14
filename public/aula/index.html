@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Laboratorio de Seguridad Social · Consola de gestión</title
+  ><meta name="theme-color" content="#0d382b" /><meta
+    name="apple-mobile-web-app-capable"
+    content="yes"
+  /><meta name="apple-mobile-web-app-status-bar-style" content="default" /><meta
+    name="apple-mobile-web-app-title"
+    content="Laboratorio SS"
+  /><link rel="manifest" href="manifest.webmanifest" /><link
+    rel="icon"
+    href="icons/laboratorio-favicon-v2.png"
+    type="image/png"
+  /><link rel="apple-touch-icon" href="icons/laboratorio-touch-v2.png" /><link
+    rel="stylesheet"
+    href="style.css"
+  /><link rel="stylesheet" href="brand-v2.css" />
+  <link rel="stylesheet" href="modes.css" />
+  <body>
+    <a class="skip-link" href="#app">Saltar al contenido</a>
+    <aside>
+      <a
+        class="brand"
+        href="#escritorio"
+        aria-label="Laboratorio de Seguridad Social · Consola de gestión"
+        ><img
+          class="brand-emblem"
+          src="icons/laboratorio-emblema-v2.png"
+          alt=""
+        /><span class="brand-name"
+          >Laboratorio<span>de Seguridad Social</span></span
+        ></a
+      ><button
+        id="mobile-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        Menú ☰
+      </button>
+      <p class="aside-label">LABORATORIO DOCENTE</p>
+      <nav id="main-navigation" aria-label="Navegación principal">
+        <a href="#escritorio">▦ &nbsp; Consola de gestión</a
+        ><a href="#modulo/tgss">▤ &nbsp; TGSS · Encuadramiento</a
+        ><a href="#modulo/delta">⚑ &nbsp; Laboratorio Delt@</a
+        ><a href="#modulo/cepross">◇ &nbsp; Laboratorio CEPROSS</a
+        ><a href="#modulo/red">▣ &nbsp; Laboratorio RED / SILTRA</a
+        ><a href="#modulo/sld">◈ &nbsp; SLD / Cotización</a
+        ><a href="#modulo/mutua">◇ &nbsp; Mutua · Asistencia y prestaciones</a
+        ><a href="#progreso">◷ &nbsp; Mi progreso</a
+        ><a href="#entregas">▣ &nbsp; Entregas evaluables</a
+        ><a href="#tutorial">? &nbsp; Tutorial del aula</a
+        ><a href="#cuenta">♙ &nbsp; Mi cuenta y grupos</a
+        ><a href="#docencia" id="teacher-link" hidden>▦ &nbsp; Panel docente</a
+        ><a href="#movil">▣ &nbsp; Añadir acceso al móvil</a
+        ><a href="#guia">§ &nbsp; Guía y fuentes</a>
+      </nav>
+      <div class="aside-bottom">
+        <b>Derecho de la<br />Seguridad Social I</b>
+        <p>RL0918 · Aula universitaria</p>
+        <span class="pill">ENTORNO SIMULADO</span>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span>LABORATORIO DE SEGURIDAD SOCIAL · RL0918</span
+        ><span class="status">● Guardado local</span>
+      </header>
+      <div id="account-strip" class="practice-bar" hidden></div>
+      <div id="sync-notice" class="notice" hidden role="status"></div>
+      <div id="app" tabindex="-1"></div>
+      <footer aria-label="Autoría y afiliación profesional">
+        <div class="credit-title">
+          Laboratorio de Seguridad Social · Derecho de la Seguridad Social I
+        </div>
+        <div>
+          Autora y desarrolladora: Profa. Dra. Arántzazu Vicente-Palacio
+          (UJI-Castellón).
+        </div>
+        <div>© 2026 Universitat Jaume I.</div>
+        <small class="credit-note"
+          >Desarrollado con la asistencia de herramientas de IA generativa en
+          tareas de programación y diseño visual.</small
+        >
+        <p class="simulation-note">
+          Recurso educativo independiente · Sin conexión con la TGSS · Utiliza
+          únicamente los datos ficticios de cada supuesto.
+        </p>
+      </footer>
+    </main>
+    <script src="original-cases.js"></script>
+    <script src="bank.js"></script>
+    <script src="legal-bank.js"></script>
+    <script src="coverage.js"></script>
+    <script src="delta-bank.js"></script>
+    <script src="red-bank.js"></script>
+    <script src="cepross-bank.js"></script>
+    <script src="sld-bank.js"></script>
+    <script src="mutua-bank.js"></script>
+    <script src="account.js"></script>
+    <script src="assessment.js"></script>
+    <script src="tutorial.js"></script>
+    <script src="desktop.js"></script>
+    <script src="mobile.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

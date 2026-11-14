@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estadísticas · Laboratorio de Seguridad Social</title>
+<style>body{font:16px system-ui, sans-serif;color:#143c31;background:#f4f7f3;margin:0}main{max-width:980px;margin:0 auto;padding:32px 20px}h1{font-size:2rem}a{color:#175c49}section{background:white;border:1px solid #dce5df;border-radius:12px;padding:20px;margin:18px 0}table{width:100%;border-collapse:collapse}th,td{padding:12px;text-align:left;border-bottom:1px solid #e2e8e2}th{text-align:left}td:not(:first-child),th:not(:first-child){text-align:right}p{line-height:1.5}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.cards div{background:#f1f5f2;padding:14px;border-radius:8px}.cards strong{font-size:1.5rem;display:block}button{padding:10px 16px;border:0;border-radius:8px;background:#14674d;color:white;cursor:pointer}</style></head>
+<body><main><p><a href="/aula/">← Volver al laboratorio</a></p><h1>Impacto docente · Estadísticas generales</h1>
+<p>Datos agregados de las cuentas del laboratorio. La práctica local anónima no figura en estos resultados.</p>
+<button id="refresh">Actualizar</button><p id="status" role="status">Cargando estadísticas…</p>
+<section id="summary" hidden><h2>Actividad registrada</h2><div id="counts" class="cards"></div><h2>Actividad por módulo</h2><table><thead><tr><th>Módulo</th><th>Registros</th><th>Completados</th><th>Incidencias</th></tr></thead><tbody id="modules"></tbody></table>
+<p>Los registros de validación sin incidencias no equivalen necesariamente a prácticas terminadas.</p></section>
+<section><h2>Alcance y privacidad</h2><p>Panel exclusivo de la administración del laboratorio. No muestra nombres, correos, respuestas ni calificaciones. No debe utilizarse como medida de usuarios únicos sin analizar previamente el método de recogida.</p></section></main>
+<script>
+const counts=document.getElementById('counts'), rows=document.getElementById('modules'), status=document.getElementById('status'), section=document.getElementById('summary');
+const titles={accounts:'Cuentas activadas',teachers:'Perfiles docentes',groups:'Grupos',attempts:'Registros de práctica',submissions:'Entregas',activities:'Actividades evaluables'};
+async function update(){status.textContent='Consultando datos…'; section.hidden=true;
+ try{const res=await fetch('/api/admin/summary',{credentials:'same-origin',cache:'no-store'});
+ if(res.status===401){status.textContent='Debes iniciar sesión en el laboratorio para consultar las estadísticas.';return}
+ if(res.status===403){status.textContent='Acceso restringido. La cuenta debe estar autorizada expresamente por la administración.';return}
+ if(!res.ok)throw Error('No se han podido consultar los datos.');
+ const data=await res.json();counts.replaceChildren();rows.replaceChildren();
+ for(const [key,val] of Object.entries(data.counts||{})){const box=document.createElement('div');const strong=document.createElement('strong');strong.textContent=Number(val).toLocaleString('es-ES');box.append(strong,document.createTextNode(titles[key]||key));counts.append(box)}
+ for(const [name,vals] of Object.entries(data.modules||{})){const tr=document.createElement('tr');for(const val of [name,vals.total,vals.completed,vals.incidents]){const td=document.createElement('td');td.textContent=String(val);tr.append(td)}rows.append(tr)}
+ section.hidden=false;status.textContent='Datos actualizados.';
+ }catch(e){status.textContent=e.message}}
+document.getElementById('refresh').addEventListener('click',update);update();
+</script></body></html>

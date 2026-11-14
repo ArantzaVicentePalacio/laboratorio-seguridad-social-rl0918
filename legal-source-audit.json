@@ -1,0 +1,1383 @@
+{
+  "reviewed": "2026-11-13",
+  "case_mapping": {
+    "inscripcion": [
+      "lg138",
+      "rd11",
+      "rd13"
+    ],
+    "inscripcion-02": [
+      "lg138",
+      "rd11"
+    ],
+    "inscripcion-03": [
+      "rd10",
+      "lg138"
+    ],
+    "inscripcion-04": [
+      "rd10",
+      "lg138"
+    ],
+    "inscripcion-05": [
+      "rd11"
+    ],
+    "inscripcion-06": [
+      "rd13"
+    ],
+    "inscripcion-07": [
+      "lg138",
+      "rd11"
+    ],
+    "inscripcion-08": [
+      "rd11",
+      "lp66"
+    ],
+    "inscripcion-09": [
+      "rd11",
+      "lp5"
+    ],
+    "inscripcion-10": [
+      "lg138",
+      "rd11"
+    ],
+    "inscripcion-11": [
+      "rd16",
+      "lg17"
+    ],
+    "inscripcion-12": [
+      "lp5",
+      "rd12"
+    ],
+    "inscripcion-13": [
+      "rd11",
+      "rd12",
+      "lp68"
+    ],
+    "inscripcion-14": [
+      "rd11",
+      "rd17"
+    ],
+    "inscripcion-15": [
+      "rd13"
+    ],
+    "inscripcion-16": [
+      "rd11",
+      "rd13"
+    ],
+    "inscripcion-17": [
+      "lg138",
+      "rd14"
+    ],
+    "inscripcion-18": [
+      "rd11",
+      "rd14"
+    ],
+    "inscripcion-19": [
+      "rd10",
+      "lg138"
+    ],
+    "inscripcion-20": [
+      "lg138"
+    ],
+    "inscripcion-21": [
+      "rd11",
+      "rd13"
+    ],
+    "inscripcion-22": [
+      "rd17"
+    ],
+    "inscripcion-23": [
+      "rd17"
+    ],
+    "inscripcion-24": [
+      "rd19",
+      "et44"
+    ],
+    "inscripcion-25": [
+      "rd19",
+      "et44"
+    ],
+    "inscripcion-26": [
+      "rd18"
+    ],
+    "inscripcion-27": [
+      "rd18",
+      "rd29"
+    ],
+    "inscripcion-28": [
+      "lg138",
+      "rd20"
+    ],
+    "inscripcion-29": [
+      "lp53",
+      "rd16"
+    ],
+    "inscripcion-30": [
+      "rd12",
+      "lp68"
+    ],
+    "inscripcion-31": [
+      "rd14",
+      "lg138"
+    ],
+    "inscripcion-32": [
+      "rd11",
+      "lp66",
+      "lp68"
+    ],
+    "inscripcion-33": [
+      "rd19",
+      "et44",
+      "rd17"
+    ],
+    "inscripcion-34": [
+      "rd13",
+      "rd11"
+    ],
+    "inscripcion-35": [
+      "lg138",
+      "rd21",
+      "rd24",
+      "rd29"
+    ],
+    "afiliacion": [
+      "rd6",
+      "rd21",
+      "rd24"
+    ],
+    "afiliacion-02": [
+      "rd21",
+      "rd24"
+    ],
+    "afiliacion-03": [
+      "rd21",
+      "rd22",
+      "lg17"
+    ],
+    "afiliacion-04": [
+      "rd21",
+      "rd22",
+      "nussGuide"
+    ],
+    "afiliacion-05": [
+      "rd6",
+      "rd21"
+    ],
+    "afiliacion-06": [
+      "rd6",
+      "rd29"
+    ],
+    "afiliacion-07": [
+      "rd21",
+      "rd22"
+    ],
+    "afiliacion-08": [
+      "rd21"
+    ],
+    "afiliacion-09": [
+      "rd21"
+    ],
+    "afiliacion-10": [
+      "rd22",
+      "lg17"
+    ],
+    "afiliacion-11": [
+      "rd28",
+      "rgpd"
+    ],
+    "afiliacion-12": [
+      "rd21",
+      "rd28",
+      "personalGuide"
+    ],
+    "afiliacion-13": [
+      "rd28",
+      "rgpd"
+    ],
+    "afiliacion-14": [
+      "rd21",
+      "rd13"
+    ],
+    "afiliacion-15": [
+      "rd21",
+      "lp66",
+      "lp68"
+    ],
+    "afiliacion-16": [
+      "rd21",
+      "lp66"
+    ],
+    "afiliacion-17": [
+      "rd21",
+      "lp66"
+    ],
+    "afiliacion-18": [
+      "rd21",
+      "lp9",
+      "nussGuide"
+    ],
+    "afiliacion-19": [
+      "rd21",
+      "rd28"
+    ],
+    "afiliacion-20": [
+      "rd21",
+      "rgpd"
+    ],
+    "afiliacion-21": [
+      "lp53"
+    ],
+    "afiliacion-22": [
+      "rd6",
+      "rd21",
+      "rd55"
+    ],
+    "afiliacion-23": [
+      "rd21",
+      "rd22"
+    ],
+    "afiliacion-24": [
+      "lp5"
+    ],
+    "afiliacion-25": [
+      "lp5",
+      "nussGuide"
+    ],
+    "afiliacion-26": [
+      "lp5",
+      "nussGuide"
+    ],
+    "afiliacion-27": [
+      "rd6",
+      "rd21"
+    ],
+    "afiliacion-28": [
+      "rd6",
+      "rd7"
+    ],
+    "afiliacion-29": [
+      "rd6",
+      "rd7"
+    ],
+    "afiliacion-30": [
+      "rd21",
+      "rd31"
+    ],
+    "afiliacion-31": [
+      "rd24",
+      "rd27",
+      "rd29",
+      "rd35a",
+      "lg140"
+    ],
+    "afiliacion-32": [
+      "rd21",
+      "rd28"
+    ],
+    "afiliacion-33": [
+      "rd6",
+      "rd21",
+      "rd28",
+      "rd55"
+    ],
+    "afiliacion-34": [
+      "rd21",
+      "rd24",
+      "rd29"
+    ],
+    "afiliacion-35": [
+      "rd21",
+      "lg17",
+      "rd22"
+    ],
+    "alta": [
+      "lg139",
+      "rd30",
+      "rd32a"
+    ],
+    "alta-02": [
+      "rd29",
+      "rd32a",
+      "rd35a"
+    ],
+    "alta-03": [
+      "et12",
+      "rd30"
+    ],
+    "alta-04": [
+      "rd21",
+      "rd6",
+      "rd30"
+    ],
+    "alta-05": [
+      "rd32a",
+      "rd35a"
+    ],
+    "alta-06": [
+      "rd10",
+      "rd30"
+    ],
+    "alta-07": [
+      "rd32a",
+      "rd35a"
+    ],
+    "alta-08": [
+      "rd7",
+      "rd32a"
+    ],
+    "alta-09": [
+      "et15",
+      "rd30"
+    ],
+    "alta-10": [
+      "rd7",
+      "rd29"
+    ],
+    "alta-11": [
+      "lg138",
+      "rd13",
+      "rd30"
+    ],
+    "alta-12": [
+      "rd21",
+      "rd24"
+    ],
+    "alta-13": [
+      "rd21",
+      "rd30"
+    ],
+    "alta-14": [
+      "lg17",
+      "rd30",
+      "lp53"
+    ],
+    "alta-15": [
+      "rd35a",
+      "rd55"
+    ],
+    "alta-16": [
+      "rd35a"
+    ],
+    "alta-17": [
+      "rd32a",
+      "rd35a",
+      "rd31"
+    ],
+    "alta-18": [
+      "et12",
+      "rd30"
+    ],
+    "alta-19": [
+      "rd32a",
+      "rd35a"
+    ],
+    "alta-20": [
+      "et8",
+      "lg139",
+      "rd29"
+    ],
+    "alta-21": [
+      "rd29",
+      "rd35a",
+      "lg144",
+      "lg140"
+    ],
+    "alta-22": [
+      "et1",
+      "lg139",
+      "rd29",
+      "lg140"
+    ],
+    "alta-23": [
+      "rd21",
+      "rd30",
+      "et12"
+    ],
+    "alta-24": [
+      "ex36",
+      "rd21"
+    ],
+    "alta-25": [
+      "rd29",
+      "rd30"
+    ],
+    "alta-26": [
+      "et44",
+      "rd19",
+      "rd29"
+    ],
+    "alta-27": [
+      "et12",
+      "rd30"
+    ],
+    "alta-28": [
+      "rd30",
+      "rd55",
+      "lp109"
+    ],
+    "alta-29": [
+      "lgenc",
+      "rd7"
+    ],
+    "alta-30": [
+      "ue",
+      "rd7"
+    ],
+    "alta-31": [
+      "rd30",
+      "rd31"
+    ],
+    "alta-32": [
+      "lg138",
+      "rd21",
+      "rd24",
+      "rd29"
+    ],
+    "alta-33": [
+      "et1",
+      "rd29",
+      "rd35a",
+      "lg140"
+    ],
+    "alta-34": [
+      "et44",
+      "rd19",
+      "rd29"
+    ],
+    "alta-35": [
+      "rd30",
+      "rd55",
+      "lp109"
+    ],
+    "baja": [
+      "lg139",
+      "rd29",
+      "rd30",
+      "et49d"
+    ],
+    "baja-02": [
+      "rd29",
+      "rd35b",
+      "et49d"
+    ],
+    "baja-03": [
+      "et49",
+      "rd29",
+      "rd35b"
+    ],
+    "baja-04": [
+      "rd29",
+      "et49"
+    ],
+    "baja-05": [
+      "rd7",
+      "rd29"
+    ],
+    "baja-06": [
+      "et49d",
+      "rd30"
+    ],
+    "baja-07": [
+      "et49",
+      "rd35b"
+    ],
+    "baja-08": [
+      "et49",
+      "rd30"
+    ],
+    "baja-09": [
+      "rd29it",
+      "et45",
+      "lg144"
+    ],
+    "baja-10": [
+      "et38",
+      "lg144"
+    ],
+    "baja-11": [
+      "et34",
+      "rd29"
+    ],
+    "baja-12": [
+      "et49",
+      "rd31"
+    ],
+    "baja-13": [
+      "rd21",
+      "rd30"
+    ],
+    "baja-14": [
+      "rd30"
+    ],
+    "baja-15": [
+      "et15",
+      "et49",
+      "rd29"
+    ],
+    "baja-16": [
+      "et49d",
+      "rd29"
+    ],
+    "baja-17": [
+      "rd55",
+      "lp109",
+      "rd30"
+    ],
+    "baja-18": [
+      "rd30e",
+      "lp16"
+    ],
+    "baja-19": [
+      "lg17",
+      "lp53"
+    ],
+    "baja-20": [
+      "lg139",
+      "rd29"
+    ],
+    "baja-21": [
+      "et12",
+      "rd32v",
+      "rd37"
+    ],
+    "baja-22": [
+      "lg147v",
+      "et49",
+      "rd35b"
+    ],
+    "baja-23": [
+      "et45",
+      "et49",
+      "rd29it"
+    ],
+    "baja-24": [
+      "et49e",
+      "rd29"
+    ],
+    "baja-25": [
+      "rd35a"
+    ],
+    "baja-26": [
+      "rd55",
+      "rd35b"
+    ],
+    "baja-27": [
+      "rd35b",
+      "rd32v"
+    ],
+    "baja-28": [
+      "rd18",
+      "rd29"
+    ],
+    "baja-29": [
+      "et49",
+      "et56",
+      "rd35b"
+    ],
+    "baja-30": [
+      "et56",
+      "rd55"
+    ],
+    "baja-31": [
+      "et44",
+      "rd19",
+      "rd29"
+    ],
+    "baja-32": [
+      "et49",
+      "rd31",
+      "rd30"
+    ],
+    "baja-33": [
+      "rd7",
+      "rd29"
+    ],
+    "baja-34": [
+      "et45",
+      "et49",
+      "lg147v",
+      "rd35b"
+    ],
+    "baja-35": [
+      "rd30",
+      "rd55",
+      "lp109"
+    ],
+    "variacion": [
+      "et12",
+      "rd32v",
+      "rd37"
+    ],
+    "variacion-02": [
+      "et12",
+      "rd32v",
+      "rd37"
+    ],
+    "variacion-03": [
+      "et12",
+      "rd32v",
+      "rd37"
+    ],
+    "variacion-04": [
+      "et12",
+      "rd32v",
+      "rd37"
+    ],
+    "variacion-05": [
+      "rd37"
+    ],
+    "variacion-06": [
+      "rd28",
+      "personalGuide"
+    ],
+    "variacion-07": [
+      "rd28",
+      "personalGuide"
+    ],
+    "variacion-08": [
+      "rd17"
+    ],
+    "variacion-09": [
+      "rd17"
+    ],
+    "variacion-10": [
+      "et12",
+      "rd37"
+    ],
+    "variacion-11": [
+      "et12",
+      "rd37"
+    ],
+    "variacion-12": [
+      "et12",
+      "rd37"
+    ],
+    "variacion-13": [
+      "et12",
+      "rd37"
+    ],
+    "variacion-14": [
+      "et15",
+      "rd30",
+      "rd37"
+    ],
+    "variacion-15": [
+      "rd21",
+      "rd30"
+    ],
+    "variacion-16": [
+      "rd30",
+      "rd29"
+    ],
+    "variacion-17": [
+      "lg17",
+      "lp53"
+    ],
+    "variacion-18": [
+      "et12",
+      "rd31"
+    ],
+    "variacion-19": [
+      "et12",
+      "rd37"
+    ],
+    "variacion-20": [
+      "et35",
+      "et34"
+    ],
+    "variacion-21": [
+      "et34",
+      "rd37"
+    ],
+    "variacion-22": [
+      "rd55",
+      "lp109"
+    ],
+    "variacion-23": [
+      "rd32v",
+      "rd37"
+    ],
+    "variacion-24": [
+      "rd37",
+      "rd31"
+    ],
+    "variacion-25": [
+      "rd7",
+      "rd37"
+    ],
+    "variacion-26": [
+      "rd29",
+      "et49"
+    ],
+    "variacion-27": [
+      "et44",
+      "rd19"
+    ],
+    "variacion-28": [
+      "rd14",
+      "rd17"
+    ],
+    "variacion-29": [
+      "rd11",
+      "rd13"
+    ],
+    "variacion-30": [
+      "et22",
+      "rd30"
+    ],
+    "variacion-31": [
+      "rd17",
+      "rd30"
+    ],
+    "variacion-32": [
+      "et12",
+      "rd37"
+    ],
+    "variacion-33": [
+      "rd55",
+      "rd37",
+      "lp109"
+    ],
+    "variacion-34": [
+      "rd28",
+      "et12",
+      "rd37"
+    ],
+    "variacion-35": [
+      "et15",
+      "et12",
+      "rd37"
+    ],
+    "domicilio": [
+      "rd28",
+      "lg17",
+      "personalGuide"
+    ],
+    "domicilio-02": [
+      "rd28",
+      "lg17"
+    ],
+    "domicilio-03": [
+      "rd28",
+      "lg17",
+      "personalGuide"
+    ],
+    "domicilio-04": [
+      "rd28",
+      "lg17",
+      "personalGuide"
+    ],
+    "domicilio-05": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-06": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-07": [
+      "rd28",
+      "rd6"
+    ],
+    "domicilio-08": [
+      "rd28",
+      "rd6"
+    ],
+    "domicilio-09": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-10": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-11": [
+      "rd28",
+      "rd11"
+    ],
+    "domicilio-12": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-13": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-14": [
+      "lp9",
+      "personalGuide"
+    ],
+    "domicilio-15": [
+      "lp9",
+      "personalGuide"
+    ],
+    "domicilio-16": [
+      "lp5"
+    ],
+    "domicilio-17": [
+      "lp5",
+      "personalGuide"
+    ],
+    "domicilio-18": [
+      "lg17",
+      "rd53"
+    ],
+    "domicilio-19": [
+      "lg17",
+      "rd53"
+    ],
+    "domicilio-20": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-21": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-22": [
+      "rd21",
+      "rd28",
+      "personalGuide"
+    ],
+    "domicilio-23": [
+      "rd21",
+      "rgpd"
+    ],
+    "domicilio-24": [
+      "rd28",
+      "personalGuide"
+    ],
+    "domicilio-25": [
+      "lp66",
+      "lp68"
+    ],
+    "domicilio-26": [
+      "lp5",
+      "lp9",
+      "rgpd"
+    ],
+    "domicilio-27": [
+      "lp16",
+      "lp53"
+    ],
+    "domicilio-28": [
+      "rd28",
+      "rd55",
+      "lp109"
+    ],
+    "domicilio-29": [
+      "rd21",
+      "rd22"
+    ],
+    "domicilio-30": [
+      "rd17",
+      "rd28"
+    ],
+    "domicilio-31": [
+      "rd32v",
+      "rd37",
+      "rd28"
+    ],
+    "domicilio-32": [
+      "rd21",
+      "rd28"
+    ],
+    "domicilio-33": [
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-34": [
+      "lp5",
+      "rd28",
+      "rgpd"
+    ],
+    "domicilio-35": [
+      "rd21",
+      "rd28",
+      "rgpd"
+    ]
+  },
+  "references": {
+    "rd6": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 6.1.2.º y 3.º",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a6",
+      "rule": "La afiliación es única para los distintos regímenes y se extiende a toda la vida. No se crea otra por cambiar de empresa o provincia.",
+      "kind": "Norma"
+    },
+    "rd7": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 7.1 y 4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a7",
+      "rule": "El alta responde a la actividad y régimen aplicables. Pueden coexistir varias relaciones de pluriempleo o pluriactividad, cada una con su encuadramiento.",
+      "kind": "Norma"
+    },
+    "rd10": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a10",
+      "rule": "La condición de empresario deriva de emplear trabajadores por cuenta ajena; no exige ánimo de lucro ni una forma societaria determinada.",
+      "kind": "Norma"
+    },
+    "rd11": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 11.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a11",
+      "rule": "La inscripción requiere identificar al empresario, su domicilio y actividad, con los datos y documentos exigidos. La identificación ha de corresponder al titular real.",
+      "kind": "Norma"
+    },
+    "rd12": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a12",
+      "rule": "La solicitud de inscripción se dirige a la TGSS por el procedimiento establecido. Los defectos deben subsanarse en el expediente, sin inventar los datos que faltan.",
+      "kind": "Norma"
+    },
+    "rd13": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 13",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a13",
+      "rule": "La inscripción incorpora la identificación del empresario y la asignación de su código de cuenta de cotización. Deben comprobarse las cuentas necesarias según actividad y distribución territorial.",
+      "kind": "Norma"
+    },
+    "rd14": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a14",
+      "rule": "La protección de contingencias profesionales y, cuando proceda, de la incapacidad temporal debe formalizarse con la entidad y mediante la opción aplicables al empresario.",
+      "kind": "Norma"
+    },
+    "rd16": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 16",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a16",
+      "rule": "El Registro de Empresarios recoge a los empleadores y sus datos. Antes de duplicar una inscripción debe comprobarse la que ya consta.",
+      "kind": "Norma"
+    },
+    "rd17": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 17.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a17",
+      "rule": "Los cambios empresariales previstos en este precepto se comunican como variaciones. La opción de cobertura tiene reglas y antelación propias; no se presume que todos los cambios sigan un plazo único.",
+      "kind": "Norma"
+    },
+    "rd18": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 18.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a18",
+      "rule": "El cese temporal o definitivo empresarial tiene comunicación propia y debe coordinarse, en su caso, con las bajas de los trabajadores.",
+      "kind": "Norma"
+    },
+    "rd19": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 19.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a19",
+      "rule": "La sucesión exige anotar la nueva titularidad; el tratamiento difiere según el adquirente esté o no inscrito previamente. No es un simple cambio de denominación.",
+      "kind": "Norma"
+    },
+    "rd20": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 20",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a20",
+      "rule": "El incumplimiento de obligaciones empresariales puede originar actuación de oficio. Presentar después no permite sustituir por una fecha ficticia el comienzo real.",
+      "kind": "Norma"
+    },
+    "rd21": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 21.1–3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a21",
+      "rule": "El NUSS identifica al ciudadano. Quien no lo tenga lo solicita antes de su afiliación y alta; en estas solicitudes debe constar el número propio y la identidad del interesado.",
+      "kind": "Norma"
+    },
+    "rd22": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 22.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a22",
+      "rule": "El documento identificativo permite acreditar los datos de Seguridad Social de su titular. Consultar o acreditar un NUSS ya existente no equivale a asignar otro.",
+      "kind": "Norma"
+    },
+    "rd24": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 24.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a24",
+      "rule": "El empresario solicita la afiliación de quien ingresa a su servicio sin estar afiliado. La solicitud incorpora el NUSS y documentación personal e implica el alta inicial correspondiente.",
+      "kind": "Norma"
+    },
+    "rd27": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 27.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a27",
+      "rule": "La afiliación debe promoverse antes del comienzo de la prestación en los términos previstos para las altas iniciales.",
+      "kind": "Norma"
+    },
+    "rd28": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 28.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a28",
+      "rule": "Los datos de afiliación que cambian deben comunicarse y acreditarse por el cauce establecido. Se corrige el dato personal manteniendo la continuidad de la identidad.",
+      "kind": "Norma"
+    },
+    "rd29": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 29.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a29",
+      "rule": "La empresa debe comunicar el inicio o cese de la prestación de cada trabajador. Cada movimiento debe referirse a la relación y cuenta afectadas.",
+      "kind": "Norma"
+    },
+    "rd29it": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 29.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a29",
+      "rule": "La incapacidad temporal no se considera cese para causar baja mientras se mantenga la obligación empresarial de cotizar. La baja médica y la baja por cese laboral son actos distintos.",
+      "kind": "Norma"
+    },
+    "rd30": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 30.1–3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a30",
+      "rule": "Las comunicaciones incluyen datos de empresa, cuenta, identidad, actividad y fecha real del inicio o cese. Un dato formalmente válido de otro expediente no identifica esta relación.",
+      "kind": "Norma"
+    },
+    "rd30e": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 30.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a30",
+      "rule": "Los movimientos electrónicos deben garantizar autenticidad, integridad, conservación y recepción por TGSS. Un formulario guardado sin presentación no acredita que se haya comunicado.",
+      "kind": "Norma"
+    },
+    "rd31": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 31",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a31",
+      "rule": "Deben aportarse los datos y documentos necesarios para acreditar los requisitos de la actuación. Una discordancia que impide saber qué ocurrió debe aclararse antes de darla por resuelta.",
+      "kind": "Norma"
+    },
+    "rd32a": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 32.3.1.º",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a32",
+      "rule": "En el régimen general, el alta se solicita antes del comienzo de la prestación, con el límite de anticipación previsto en este precepto. Presentación, firma del contrato e inicio efectivo son hechos distintos.",
+      "kind": "Norma"
+    },
+    "rd32v": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 32.3.2.º y 4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a32",
+      "rule": "Las bajas y variaciones de datos de trabajadores se comunican dentro de los seis días naturales siguientes al cese o al cambio, según la redacción vigente del art. 32.3.2.º tras el RD 643/2026. El apartado 4 remite al art. 28 en lo no previsto. Debe consultarse la redacción vigente y distinguir estos movimientos de las variaciones empresariales o de afiliación.",
+      "kind": "Norma"
+    },
+    "rd35a": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 35.1.1.º",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a35",
+      "rule": "El alta previa produce efectos desde el inicio de la actividad. La no incorporación y las altas tardías tienen reglas propias: no debe presumirse que cualquier fecha introducida determine automáticamente sus efectos.",
+      "kind": "Norma"
+    },
+    "rd35of": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 35.1.2.º",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a35",
+      "rule": "El alta de oficio y su retroacción dependen de la actuación que la origina, de las cuotas y de las demás circunstancias legalmente previstas. No se identifica sin más con el alta tardía solicitada por la empresa.",
+      "kind": "Norma"
+    },
+    "rd35b": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 35.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a35",
+      "rule": "El cese y la comunicación de la baja inciden en la obligación de cotizar en los términos de este precepto. Si la comunicación es tardía, hay que revisar sus efectos con prueba del cese real.",
+      "kind": "Norma"
+    },
+    "rd37": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 37.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a37",
+      "rule": "Las variaciones producen efectos conforme al momento del cambio y al cumplimiento de la comunicación en tiempo y forma. Las omisiones y los errores previos requieren revisar el periodo afectado.",
+      "kind": "Norma"
+    },
+    "rd53": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 53.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a53",
+      "rule": "Empresarios y trabajadores tienen derecho a conocer los datos que sobre ellos constan en TGSS, dentro de los límites del acceso y protección de la información.",
+      "kind": "Norma"
+    },
+    "rd55": {
+      "label": "Real Decreto 84/1996, de 26 de enero · Reglamento de inscripción, afiliación, altas, bajas y variaciones",
+      "article": "Artículo 55",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a55",
+      "rule": "Las discordancias en los actos de encuadramiento deben corregirse por la vía de revisión o rectificación que proceda. Una rectificación material no permite resolver sin más controversias jurídicas o alterar hechos no acreditados.",
+      "kind": "Norma"
+    },
+    "lg16": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 16.1–4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a16",
+      "rule": "La afiliación es obligatoria y única. La ley distribuye las obligaciones de promover afiliación y comunicar altas, bajas y variaciones, y permite actuaciones del interesado y de oficio ante incumplimientos.",
+      "kind": "Norma"
+    },
+    "lg17": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 17.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a17",
+      "rule": "La Administración debe mantener actualizados los datos de afiliación y facilitar información a empresarios y trabajadores sobre los que les afectan.",
+      "kind": "Norma"
+    },
+    "lg138": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 138.1 y 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a138",
+      "rule": "La inscripción empresarial es previa al inicio de la actividad con personal y debe acompañarse de la opción de protección correspondiente. La ley exige comunicar las variaciones de los datos de inscripción.",
+      "kind": "Norma"
+    },
+    "lg140": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 140.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a140",
+      "rule": "El procedimiento y los plazos se desarrollan reglamentariamente. La ley distingue las solicitudes tardías de afiliación o alta de las actuaciones de oficio; no cabe atribuir una retroacción general al alta fuera de plazo.",
+      "kind": "Norma"
+    },
+    "lg139": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 139.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a139",
+      "rule": "El empresario solicita la afiliación y comunica el ingreso o cese del trabajador para su alta o baja en el Régimen General.",
+      "kind": "Norma"
+    },
+    "lg144": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 144.1–4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a144",
+      "rule": "La obligación de cotizar se vincula al comienzo del trabajo y se mantiene en los supuestos legales, entre ellos determinadas situaciones de suspensión. Cotización, contrato y movimiento de encuadramiento deben distinguirse.",
+      "kind": "Norma"
+    },
+    "lg147v": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 147.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a147",
+      "rule": "Las vacaciones anuales devengadas y no disfrutadas retribuidas al finalizar la relación tienen liquidación y cotización complementaria propias. No se cambia por ello ficticiamente el día de extinción contractual.",
+      "kind": "Norma"
+    },
+    "lgenc": {
+      "label": "Real Decreto Legislativo 8/2015, de 30 de octubre · Ley General de la Seguridad Social",
+      "article": "Artículo 136.2.b) y c), y 305.2.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a136",
+      "rule": "En sociedades de capital importan las funciones de dirección y gerencia, la retribución y el control efectivo. Ser socio o administrador no determina por sí solo un encuadramiento único.",
+      "kind": "Norma"
+    },
+    "et1": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 1.1 y 8.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a1",
+      "rule": "La realidad de los servicios retribuidos, por cuenta ajena y bajo organización y dirección ajenas, resulta decisiva. La falta de un contrato firmado no elimina una relación laboral acreditada.",
+      "kind": "Norma"
+    },
+    "et8": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 8.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a8",
+      "rule": "La comunicación del contenido contractual al servicio público de empleo tiene finalidad propia. No sustituye al alta y demás obligaciones ante TGSS.",
+      "kind": "Norma"
+    },
+    "et12": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 12.1 y 4.e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a12",
+      "rule": "El tiempo parcial se compara con la jornada de un trabajador a tiempo completo comparable o la referencia prevista legalmente. La conversión entre jornada completa y parcial exige voluntariedad.",
+      "kind": "Norma"
+    },
+    "et15": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 15",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a15",
+      "rule": "La modalidad y duración deben corresponder al título contractual y a los hechos. La comunicación de datos no legitima por sí sola una modalidad temporal o una transformación inválidas.",
+      "kind": "Norma"
+    },
+    "et22": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 22",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a22",
+      "rule": "La clasificación profesional laboral depende del sistema aplicable y las funciones. Su traducción al grupo de cotización exige comprobar además las reglas de cotización correspondientes.",
+      "kind": "Norma"
+    },
+    "et34": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 34.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a34",
+      "rule": "Duración de jornada y distribución del tiempo de trabajo son conceptos distintos. Redistribuir las mismas horas no equivale necesariamente a variar el porcentaje contractual.",
+      "kind": "Norma"
+    },
+    "et35": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 35",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a35",
+      "rule": "Las horas extraordinarias y la jornada ordinaria pactada tienen tratamiento distinto. En este supuesto de jornada completa, horas extra ocasionales no equivalen por sí solas a cambiar la jornada contractual.",
+      "kind": "Norma"
+    },
+    "et38": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 38.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a38",
+      "rule": "Las vacaciones son un descanso retribuido; su disfrute durante una relación vigente no equivale a su extinción ni justifica una baja por cese.",
+      "kind": "Norma"
+    },
+    "et44": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 44.1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a44",
+      "rule": "La transmisión de una entidad económica que mantiene su identidad no extingue por sí misma las relaciones laborales: el cesionario se subroga en los derechos y obligaciones. Primero debe comprobarse si concurren sus requisitos.",
+      "kind": "Norma"
+    },
+    "et45": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 45.1.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a45",
+      "rule": "La incapacidad temporal es causa de suspensión contractual, no de extinción por sí sola. Si existe además una extinción real, ambos hechos deben analizarse separadamente.",
+      "kind": "Norma"
+    },
+    "et49": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 49.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a49",
+      "rule": "La extinción debe responder a una causa y fecha acreditadas. La firma de un documento, su envío o el pago del finiquito no fijan necesariamente la fecha efectiva de cese.",
+      "kind": "Norma"
+    },
+    "et49d": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 49.1.d)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a49",
+      "rule": "La dimisión es causa de extinción con el preaviso aplicable. Debe distinguirse la comunicación de voluntad de la fecha en que se hace efectiva.",
+      "kind": "Norma"
+    },
+    "et49e": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 49.1.e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a49",
+      "rule": "La muerte de la persona trabajadora extingue el contrato. La comunicación del cese es distinta de las prestaciones que puedan corresponder a sus familiares.",
+      "kind": "Norma"
+    },
+    "et56": {
+      "label": "Real Decreto Legislativo 2/2015, de 23 de octubre · Estatuto de los Trabajadores",
+      "article": "Artículo 56.1 y 6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a56",
+      "rule": "La impugnación del despido y la readmisión tienen consecuencias diferentes. La regularización debe atender a la decisión, al tipo de despido y a la readmisión efectivamente acordada, sin deducirla de la mera demanda.",
+      "kind": "Norma"
+    },
+    "lp5": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 5.1, 3 y 6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5",
+      "rule": "La representación debe acreditarse para formular solicitudes en nombre ajeno. La falta de acreditación admite subsanación en los términos legales; no equivale a prohibir toda actuación representada.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "lp9": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 9 y 10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9",
+      "rule": "La identificación y la firma deben efectuarse por sistemas admitidos que acrediten al interesado o su representación. Conocer sus datos no autoriza a utilizar credenciales ajenas.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "lp16": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 16.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16",
+      "rule": "La presentación registral genera un recibo acreditativo. El borrador guardado sin presentación no basta para acreditar que se ha cursado la solicitud.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "lp53": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 53.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53",
+      "rule": "El interesado puede conocer el estado de tramitación y acceder a los documentos de su expediente. Primero se comprueba la solicitud pendiente antes de reiterarla.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "lp66": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 66.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a66",
+      "rule": "La solicitud debe identificar al interesado o representante y expresar los hechos y la petición. Los datos contradictorios deben aclararse para que la actuación corresponda a la persona y objeto correctos.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "lp68": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 68.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68",
+      "rule": "Los defectos de la solicitud y documentos preceptivos se atienden mediante subsanación. Debe responderse al requerimiento concreto dentro del procedimiento abierto.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "lp109": {
+      "label": "Ley 39/2015, de 1 de octubre · Procedimiento Administrativo Común",
+      "article": "Artículo 109.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a109",
+      "rule": "La Administración puede rectificar errores materiales, de hecho o aritméticos de sus actos. Esta vía no sustituye los procedimientos de revisión o impugnación cuando hay una controversia jurídica de fondo.",
+      "kind": "Norma",
+      "qualification": "Aplicación supletoria cuando proceda: disposición adicional primera.2.b) de la Ley 39/2015. Prevalece el procedimiento específico de Seguridad Social."
+    },
+    "ex36": {
+      "label": "Ley Orgánica 4/2000, de 11 de enero · Derechos y libertades de los extranjeros",
+      "article": "Artículo 36.1, 2 y 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a36",
+      "rule": "La habilitación para trabajar y la identificación ante Seguridad Social son requisitos distintos. Debe comprobarse el título aplicable y sus excepciones; la falta de autorización no elimina sin más los derechos laborales del extranjero.",
+      "kind": "Norma"
+    },
+    "rgpd": {
+      "label": "Reglamento (UE) 2016/679, de 27 de abril · Protección de datos",
+      "article": "Artículos 5.1.d) y 16",
+      "url": "https://www.boe.es/doue/2016/119/L00001-00088.pdf",
+      "rule": "Los datos personales deben ser exactos y actualizarse cuando proceda. El interesado tiene derecho a la rectificación de los inexactos y a completar los incompletos.",
+      "kind": "Norma"
+    },
+    "ue": {
+      "label": "Reglamento (CE) 883/2004, de 29 de abril · Coordinación de sistemas de Seguridad Social",
+      "article": "Título II, artículos 11–13",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2004-81111",
+      "rule": "En las situaciones incluidas en su ámbito debe determinarse la legislación aplicable antes de decidir el encuadramiento. Si el supuesto no está cubierto por la coordinación europea, se examina el convenio internacional o la normativa que corresponda.",
+      "kind": "Norma"
+    },
+    "nussGuide": {
+      "label": "TGSS · IMPORT@SS · Solicitar el Número de la Seguridad Social",
+      "article": "Requisitos y vías de identificación del servicio",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%252C%2Bbajas%2By%2Bmodificaciones/Altas%2By%2Bafiliacion%2Bde%2Btrabajadores/Solicitar%2Bel%2Bnumero%2Bde%2Bla%2BSeguridad%2BSocial",
+      "rule": "La información oficial del servicio detalla consulta de número previo, vías documentales, solicitudes para menores y requisitos de identificación. Es una guía operativa, no un precepto legal.",
+      "kind": "Guía oficial"
+    },
+    "personalGuide": {
+      "label": "TGSS · IMPORT@SS · Datos personales",
+      "article": "Datos modificables y acceso",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Datos%20personales",
+      "rule": "El servicio permite consultar y actualizar datos identificativos, domicilio y contactos; contempla cambio de NIE a DNI y vías de representación o documentación. Es una guía operativa, no una norma.",
+      "kind": "Guía oficial"
+    }
+  },
+  "judgments": {
+    "retractacion": {
+      "label": "Tribunal Supremo, Sala de lo Social · STS de 1 de julio de 2010 · rec. 3289/2009",
+      "url": "https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/ACUERDOS%20y%20ESTUDIOS%20DOCTRINALES/FICHERO/SALA%20CUARTA_1.0.0.pdf",
+      "source": "Crónica oficial de la Sala Cuarta, año judicial 2010–2011, apartado «Dimisión del trabajador»",
+      "doctrine": "Admite la retractación de la dimisión durante el preaviso cuando no causa perjuicio al empresario.",
+      "application": "En este caso la retirada se ha aceptado antes del cese y el trabajo continúa: no debe ejecutarse una baja apoyada en la dimisión dejada sin efecto.",
+      "limits": "No es una autorización incondicionada para retractarse después de extinguido el contrato ni cuando se perjudican derechos del empresario o de terceros."
+    },
+    "vidaLaboral": {
+      "label": "Tribunal Supremo, Sala Tercera, Sección 4.ª · STS 1244/2020, de 1 de octubre · rec. 4525/2018 · ECLI:ES:TS:2020:3086",
+      "url": "https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/ACUERDOS%20y%20ESTUDIOS%20DOCTRINALES/FICHERO/20240122%20Cuadernos%20de%20casaci%C3%B3n%20-%20Empleo%20y%20Seguridad%20Social.pdf",
+      "source": "Cuadernos de casación del Tribunal Supremo · Altas en Seguridad Social · RCA 4525/2018",
+      "doctrine": "Cuando una sentencia firme del orden social declara probado un periodo de relación laboral, la vida laboral debe reflejar el alta de ese periodo aunque la empresa no hubiera cotizado.",
+      "application": "Lectura complementaria para diferenciar la prestación real, su reconocimiento judicial y la constancia administrativa del alta.",
+      "limits": "El supuesto de esta ficha no afirma que ya exista sentencia firme. No debe trasladarse automáticamente esa doctrina a toda alta tardía ni confundirse alta, cuotas y derecho a prestaciones."
+    },
+    "oficio": {
+      "label": "Tribunal Supremo, Sala Tercera, Sección 4.ª · STS 385/2026, de 26 de marzo · rec. 6679/2024",
+      "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1267099",
+      "source": "Texto de la resolución reproducido por el INAP · 6 de julio de 2026",
+      "doctrine": "En el caso examinado, el origen de las actuaciones inspectoras en una denuncia de la trabajadora resulta relevante para aplicar el art. 35.1.2.º del RD 84/1996, junto con las reglas de prescripción.",
+      "application": "Complementa el estudio de los efectos de regularización cuando intervienen Inspección y TGSS de oficio.",
+      "limits": "Esta ficha no declara que exista denuncia, acta de liquidación o sentencia firme. Antes de aplicar esa solución deben acreditarse esos presupuestos; no es la regla de todo alta tardía."
+    }
+  }
+}

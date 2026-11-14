@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794570468344,
+      "tag": "0000_motionless_jubilee",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794572052133,
+      "tag": "0001_windy_layla_miller",
+      "breakpoints": true
+    }
+  ]
+}

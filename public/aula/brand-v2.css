@@ -1,0 +1,373 @@
+/* Identidad del Laboratorio: verde botella, blanco y seis colores del emblema. */
+:root {
+  --ink: #143c30;
+  --green: #0d523c;
+  --muted: #526a60;
+  --line: #dbe5de;
+  --paper: #f4f7f3;
+  --bottle: #0d382b;
+  --gold: #e6b931;
+  --red: #e62122;
+  --orange: #f18b08;
+  --purple: #8228a4;
+  --blue: #2079d9;
+  --leaf: #25a84b;
+}
+body {
+  background: var(--paper);
+}
+aside {
+  background: var(--bottle);
+  padding: 26px 20px;
+  border-right: 1px solid #ffffff14;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 0;
+  line-height: 1.18;
+  flex-shrink: 0;
+}
+.brand-emblem {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: 12px;
+  flex: none;
+}
+.brand-name {
+  font-size: 20px;
+  font-weight: 750;
+  color: #fff;
+}
+.brand-name span {
+  display: block;
+  font-size: 12px;
+  font-weight: 550;
+  color: #f2cf62;
+  margin-top: 5px;
+  letter-spacing: 0.1px;
+}
+.aside-label {
+  margin-top: 26px;
+  color: #e9ce79;
+  letter-spacing: 1.7px;
+}
+nav a {
+  color: #e0eee5;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 12.5px;
+}
+nav a:hover,
+nav a.active {
+  background: #245542;
+  color: #fff;
+  border-color: #73937a55;
+}
+nav a.active {
+  box-shadow: inset 3px 0 var(--gold);
+}
+.aside-bottom p {
+  color: #b6cbbd;
+}
+.pill {
+  border-color: #adba9777;
+  color: inherit;
+}
+header {
+  color: #4f685a;
+}
+.eyebrow {
+  color: #176043;
+}
+h1 {
+  font-size: 45px;
+  letter-spacing: -1.2px;
+  color: var(--bottle);
+}
+.btn,
+button {
+  background: var(--green);
+  border-color: var(--green);
+  border-radius: 8px;
+}
+.btn:hover,
+button:hover {
+  background: #083f2d;
+}
+.secondary {
+  background: #fff;
+  color: var(--green);
+}
+.secondary:hover {
+  background: #edf4eb;
+}
+input:focus,
+select:focus,
+textarea:focus,
+:focus-visible {
+  outline-color: #b38516;
+}
+input,
+select,
+textarea {
+  border-color: #b4c8b9;
+  background: #fcfefb;
+}
+.notice {
+  background: #fff8df;
+  border-left-color: var(--gold);
+  color: #4d492e;
+  border-radius: 0 8px 8px 0;
+}
+.success {
+  background: #e7f5e9;
+  border: 1px solid #8dc69c;
+  color: #164c2a;
+}
+.error {
+  background: #fff0ee;
+  border-color: #e2aca5;
+  color: #8e2921;
+}
+.card,
+.panel,
+.metric {
+  box-shadow: 0 3px 14px #173c3010;
+  border-radius: 13px;
+}
+.card:hover {
+  border-color: #a7bda9;
+  box-shadow: 0 5px 20px #173c3017;
+}
+.module-grid .card {
+  border-top: 5px solid var(--module-color, var(--green));
+  padding-top: 20px;
+}
+.module-grid .card[data-module="tgss"] {
+  --module-color: var(--blue);
+}
+.module-grid .card[data-module="delta"] {
+  --module-color: var(--red);
+}
+.module-grid .card[data-module="cepross"] {
+  --module-color: var(--orange);
+}
+.module-grid .card[data-module="red"] {
+  --module-color: var(--purple);
+}
+.module-grid .card[data-module="sld"] {
+  --module-color: #bb8d15;
+}
+.module-grid .card[data-module="mutua"] {
+  --module-color: var(--leaf);
+}
+.module-grid .num {
+  color: var(--module-color);
+  font: 600 22px system-ui;
+}
+.module-state.available {
+  color: #17542d;
+  background: #e5f2e4;
+}
+.module-grid .btn {
+  margin-top: 14px;
+}
+.route-finder {
+  border-top-color: var(--gold);
+}
+.consola-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 176px;
+  gap: 30px;
+  align-items: center;
+  margin: 28px 0;
+  padding: 30px 34px;
+  border-radius: 18px;
+  color: #fff;
+  background: var(--bottle);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 5px solid var(--gold);
+}
+.consola-banner h1 {
+  color: white;
+  font-size: 49px;
+  letter-spacing: -1px;
+  margin: 12px 0 14px;
+}
+.consola-banner .eyebrow {
+  color: #f4d36a;
+}
+.consola-banner p {
+  color: #dcebe0;
+  max-width: 630px;
+  margin: 0 0 15px;
+  font-size: 16px;
+}
+.consola-banner .brand-hero {
+  width: 176px;
+  height: 176px;
+  object-fit: contain;
+  border-radius: 20px;
+}
+.consola-banner .btn {
+  background: #edc64d;
+  border-color: #edc64d;
+  color: #123b2d;
+}
+.consola-banner .secondary {
+  background: transparent;
+  color: white;
+  border-color: #adc5b4;
+}
+.consola-banner small {
+  color: #c3d9cb;
+}
+.consola-banner .actions {
+  margin: 18px 0 12px;
+}
+.level-road div {
+  background: #fff;
+  border-top: 3px solid var(--green);
+}
+.level-road div:nth-child(2) {
+  border-top-color: var(--blue);
+}
+.level-road div:nth-child(3) {
+  border-top-color: var(--purple);
+}
+.level-road div:nth-child(4) {
+  border-top-color: var(--orange);
+}
+.join-code,
+.selected-chip {
+  background: #e8f2e7;
+}
+.judgment {
+  background: #f3f0fa;
+  border-color: #dfd3eb;
+}
+.judgment-limit {
+  border-left-color: var(--purple);
+}
+.mobile-icon-demo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  border-radius: 24px;
+  margin: 18px 0;
+  box-shadow: 0 6px 18px #0d382b26;
+}
+.page-intro > a {
+  display: block;
+  margin-bottom: 14px;
+}
+.section-head .muted {
+  font-size: 12px;
+  text-align: right;
+}
+progress {
+  accent-color: var(--green);
+}
+@media (max-width: 1050px) {
+  .brand-emblem {
+    width: 45px;
+    height: 45px;
+  }
+  .brand-name {
+    font-size: 17px;
+  }
+  .brand-name span {
+    font-size: 11px;
+  }
+  .consola-banner {
+    padding: 26px;
+    grid-template-columns: minmax(0, 1fr) 130px;
+  }
+  .consola-banner .brand-hero {
+    width: 130px;
+    height: 130px;
+  }
+  .consola-banner h1 {
+    font-size: 43px;
+  }
+}
+@media (max-width: 700px) {
+  aside {
+    background: var(--bottle);
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand-emblem {
+    width: 43px;
+    height: 43px;
+  }
+  .brand-name {
+    font-size: 17px;
+  }
+  .brand-name span {
+    font-size: 10px;
+    margin-top: 4px;
+  }
+  #mobile-menu {
+    background: #245542;
+    border-color: #73937a77;
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+  #main-navigation a {
+    font-size: 14px;
+  }
+  .consola-banner {
+    grid-template-columns: 1fr;
+    padding: 24px 21px;
+    gap: 16px;
+    margin: 20px 0;
+    border-radius: 13px;
+  }
+  .consola-banner .brand-hero {
+    width: 92px;
+    height: 92px;
+    grid-row: 1;
+  }
+  .consola-banner h1 {
+    font-size: 37px;
+  }
+  .consola-banner p {
+    font-size: 16px;
+  }
+  .consola-banner .actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .consola-banner .actions > .btn {
+    width: 100%;
+  }
+  .consola-banner .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+  .section-head .muted {
+    text-align: left;
+  }
+  .module-grid .card {
+    padding: 22px;
+  }
+  h1 {
+    font-size: 34px;
+  }
+  .account-strip {
+    font-size: 12px;
+  }
+  .panel {
+    border-radius: 11px;
+  }
+}
+
+footer { text-align: center; }

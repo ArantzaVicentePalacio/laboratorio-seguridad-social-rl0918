@@ -1,0 +1,26 @@
+{
+  "id": "/aula/",
+  "name": "Laboratorio de Seguridad Social",
+  "short_name": "Laboratorio SS",
+  "lang": "es",
+  "description": "Consola de gestión y prácticas de Seguridad Social · RL0918",
+  "start_url": "/aula/index.html#escritorio",
+  "scope": "/aula/",
+  "display": "standalone",
+  "background_color": "#0d382b",
+  "theme_color": "#0d382b",
+  "icons": [
+    {
+      "src": "icons/laboratorio-mobile-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/laboratorio-mobile-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
