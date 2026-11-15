@@ -53,6 +53,39 @@ function siteAdmin(u) {
     .split(",").map(v => v.trim().toLowerCase()).filter(Boolean);
   return !!u && emails.includes(u.email.toLowerCase());
 }
+// Limitar los bytes antes de construir el JSON completo en memoria.
+// Content-Length es solo una optimización: un cliente podría omitirlo o falsearlo.
+const MAX_JSON_BYTES = 500000;
+async function boundedJsonText(request) {
+  const declared = request.headers.get("content-length");
+  if (declared !== null && /^\d+$/.test(declared) && Number(declared) > MAX_JSON_BYTES)
+    fail(413, "La solicitud es demasiado grande.");
+  if (!request.body) return "";
+  const reader = request.body.getReader();
+  const chunks = [];
+  let bytes = 0;
+  try {
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > MAX_JSON_BYTES) {
+        await reader.cancel().catch(() => {});
+        fail(413, "La solicitud es demasiado grande.");
+      }
+      chunks.push(value);
+    }
+    const buffer = new Uint8Array(bytes);
+    let offset = 0;
+    for (const chunk of chunks) {
+      buffer.set(chunk, offset);
+      offset += chunk.byteLength;
+    }
+    return new TextDecoder("utf-8", { fatal: true }).decode(buffer);
+  } finally {
+    reader.releaseLock();
+  }
+}
 const text = (v, max = 200) =>
   typeof v === "string" ? v.trim().slice(0, max) : "";
 function snapshot(raw, c) {
@@ -154,11 +187,12 @@ export async function handle(request, db, user) {
       fail(401, "Inicia sesión para guardar o consultar datos personales.");
     let body = {};
     if (request.method !== "GET") {
-      const raw = await request.text();
-      if (raw.length > 500000) fail(413, "La solicitud es demasiado grande.");
+      let raw;
       try {
+        raw = await boundedJsonText(request);
         body = JSON.parse(raw);
-      } catch {
+      } catch (error) {
+        if (error instanceof ApiError) throw error;
         fail(400, "Formato de solicitud no válido.");
       }
     }
