@@ -11,3 +11,12 @@
   for = "/api/*"
   [headers.values]
     Cache-Control = "private, no-store"
+
+# Cabeceras defensivas para las páginas y recursos públicos.
+# La política CSP completa requiere pruebas de scripts y OAuth antes de activarla.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
