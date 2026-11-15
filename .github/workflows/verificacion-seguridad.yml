@@ -1,0 +1,44 @@
+name: Verificacion de seguridad RL0918
+
+on:
+  push:
+    branches:
+      - revision-seguridad
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: revision-seguridad-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  comprobar:
+    name: Instalar, probar y compilar
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalacion reproducible
+        run: npm ci
+
+      - name: Pruebas de limites de solicitudes
+        run: npm run test:security
+
+      - name: Pruebas de PostgreSQL y permisos
+        run: npm run test:netlify
+
+      - name: Compilacion para Netlify sin desplegar
+        run: npm run build
+
+      - name: Revisar dependencias de produccion
+        run: npm audit --omit=dev --audit-level=high
