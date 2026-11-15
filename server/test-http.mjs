@@ -6,7 +6,7 @@ async function call(path,user,body,status=200){const r=await fetch(origin+'/api/
 assert.equal((await call('session',null)).user,null);await call('progress',null,undefined,401);
 await call('activate',u,{name:'Estudiante de prueba local'});await call('activate',t,{name:'Docente de prueba local'});
 assert.equal((await call('session',t)).teacher,true);
-const g=await call('teacher/groups',t,{name:'Prueba local · no es un grupo real'});await call('join',u,{code:g.code});await call('teacher/member',t,{groupId:g.id,userId:u.id,status:'approved'});
+const g=await call('teacher/groups',t,{name:'Prueba local · no es un grupo real'});await call('join',u,{code:g.code,previewGroupId:g.id,acceptSharing:true});await call('teacher/member',t,{groupId:g.id,userId:u.id,status:'approved'});
 const c=cases[0],draft={act:c.act,values:Object.fromEntries(c.fields.map(f=>[f.id,f.value]))};
 const d=await call('draft',u,{scope:g.id,caseId:c.id,draft,version:0});await call('complete',u,{scope:g.id,caseId:c.id,draft,version:d.version,requestId:crypto.randomUUID()});
 assert.equal((await call('progress?scope='+g.id,u)).history.length,1);assert.equal((await call('progress',u)).history.length,0);assert.equal((await call('teacher/progress?group='+g.id,t)).attempts.length,1);

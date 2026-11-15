@@ -17,6 +17,7 @@ const externalTeacher={userId:'docente-externo',email:'docente@otra-universidad.
 await call('activate',externalTeacher,{name:externalTeacher.displayName});
 assert.equal((await call('session',externalTeacher)).teacher,false);
 await call('teacher/groups',externalTeacher,undefined,403);
+// Activación abierta: no equivale a identidad docente verificada ni concede grupos ajenos.
 await call('teacher/enable',externalTeacher,{});
 assert.equal((await call('session',externalTeacher)).teacher,true);
 const externalGroup=await call('teacher/groups',externalTeacher,{name:'Grupo de otra universidad'});
@@ -36,7 +37,14 @@ delete process.env.LAB_ADMIN_EMAILS;
 
 
 const group=await call('teacher/groups',teacher,{name:'Grupo de prueba'});
-await call('join',student,{code:group.code});await call('progress?scope='+group.id,student,undefined,403);
+const preview = await call('group-preview?code='+group.code,student);
+assert.equal(preview.name,group.name);
+assert.equal(preview.responsible,teacher.displayName);
+assert.equal(preview.verifiedTeacher,false);
+assert(!('email' in preview));
+await call('join',student,{code:group.code},400);
+await call('join',student,{code:group.code,acceptSharing:true,previewGroupId:'wrong'},400);
+await call('join',student,{code:group.code,acceptSharing:true,previewGroupId:preview.id});await call('progress?scope='+group.id,student,undefined,403);
 await call('teacher/member',other,{groupId:group.id,userId:student.userId,status:'approved'},403);
 await call('teacher/member',teacher,{groupId:group.id,userId:student.userId,status:'approved'});
 const c=cases[0],draft={act:c.act,values:Object.fromEntries(c.fields.map(f=>[f.id,f.value])),reflection:''};

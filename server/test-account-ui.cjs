@@ -59,6 +59,9 @@ vm.runInContext(
 );
 result = vm.runInContext("accountView()", sandbox);
 assert(result.includes('id="join-group"'));
+assert(result.includes('id="enable-teacher"'));
+assert(result.includes('id="sharing-confirmation"'));
+assert(result.includes('no certifica su condición docente'));
 assert(!result.includes("<script>"));
 assert(result.includes("&lt;script&gt;"));
 assert(result.includes("Pendiente de aceptación"));

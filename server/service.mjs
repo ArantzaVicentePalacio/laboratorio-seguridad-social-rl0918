@@ -53,6 +53,9 @@ function siteAdmin(u) {
     .split(",").map(v => v.trim().toLowerCase()).filter(Boolean);
   return !!u && emails.includes(u.email.toLowerCase());
 }
+// Los responsables de grupo pueden activar su espacio de forma voluntaria.
+// La activación NO acredita condición de profesor ni concede acceso a otros grupos.
+// Una identidad docente verificada requerirá un proceso separado (no implementado).
 // Limitar los bytes antes de construir el JSON completo en memoria.
 // Content-Length es solo una optimización: un cliente podría omitirlo o falsearlo.
 const MAX_JSON_BYTES = 500000;
@@ -210,8 +213,6 @@ export async function handle(request, db, user) {
     }
     await active(db, user);
     if (path === "teacher/enable" && request.method === "POST") {
-      // Cualquiera puede asumir un rol docente, pero únicamente administrar
-      // los grupos que él mismo cree. No otorga privilegios globales.
       await run(db,
         "INSERT INTO teacher_profiles(user_id,created_at) VALUES(?,?) ON CONFLICT(user_id) DO NOTHING",
         user.userId, now());
@@ -244,6 +245,23 @@ export async function handle(request, db, user) {
       // No se devuelven nombres, correos, respuestas ni grupos pequeños.
       return json({ counts, modules, note: "Solo actividad registrada en cuentas; excluye práctica local anónima." });
     }
+    // Vista informativa antes de compartir datos con un grupo. No se muestra
+    // el correo personal del responsable al introducir un código.
+    if (path === "group-preview" && request.method === "GET") {
+      const code = text(url.searchParams.get("code"), 30).toUpperCase();
+      if (!code) fail(400, "Introduce el código de grupo.");
+      const group = await first(db,
+        "SELECT c.id,c.name,a.name AS owner_name FROM cohorts c JOIN accounts a ON a.id=c.owner_id WHERE c.code=? AND c.closed=0",
+        code);
+      if (!group) fail(404, "Código incorrecto o grupo cerrado.");
+      return json({
+        id: group.id,
+        name: group.name,
+        responsible: group.owner_name,
+        verifiedTeacher: false,
+        notice: "La condición de profesor de quien administra este grupo NO ha sido verificada por el laboratorio. Si te incorporas, podrá ver tu nombre y correo, y después de aceptarte, las prácticas que realices dentro de este grupo. Tu práctica personal no se comparte."
+      });
+    }
     if (path === "join" && request.method === "POST") {
       const code = text(body.code, 30).toUpperCase();
       const g = await first(
@@ -259,6 +277,8 @@ export async function handle(request, db, user) {
         user.userId,
       );
       if (exists) return json({ status: exists.status });
+      if (body.acceptSharing !== true || body.previewGroupId !== g.id)
+        fail(400, "Debes consultar la identidad del responsable y aceptar expresamente qué datos compartirás antes de solicitar incorporación.");
       const n = await first(
         db,
         "SELECT count(*) AS n FROM members WHERE user_id=?",
@@ -289,6 +309,8 @@ export async function handle(request, db, user) {
       if (request.method === "POST") {
         const name = text(body.name, 160);
         if (!name) fail(400, "Indica el nombre del grupo.");
+        const count = await first(db, "SELECT count(*) AS n FROM cohorts WHERE owner_id=?", user.userId);
+        if (Number(count?.n || 0) >= 20) fail(429, "Has alcanzado el máximo de 20 grupos por cuenta. Contacta con la administración si necesitas más.");
         const id = crypto.randomUUID(),
           code = crypto
             .randomUUID()
