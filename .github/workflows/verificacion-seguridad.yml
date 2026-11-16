@@ -34,6 +34,9 @@ jobs:
       - name: Pruebas de limites de solicitudes
         run: npm run test:security
 
+      - name: Consentimiento de incorporación a grupos
+        run: node server/test-consent-ui.cjs
+
       - name: Pruebas de PostgreSQL y permisos
         run: npm run test:netlify
 
