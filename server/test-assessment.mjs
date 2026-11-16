@@ -13,7 +13,7 @@ const base='https://aula.example';
 async function call(path,user,body,status=200,origin=base){const request=new Request(base+'/api/'+path,{method:body===undefined?'GET':'POST',headers:body===undefined?{}:{Origin:origin,'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});const response=await handle(request,db,user);const result=await response.json();assert.equal(response.status,status,path+' '+JSON.stringify(result));return result}
 for(const u of [teacher,student,other])await call('activate',u,{name:u.displayName});
 const group=await call('teacher/groups',teacher,{name:'Evaluación de prueba'});
-for(const u of [student,other]){await call('join',u,{code:group.code});await call('teacher/member',teacher,{groupId:group.id,userId:u.userId,status:'approved'});}
+for(const u of [student,other]){await call('join',u,{code:group.code,previewGroupId:group.id,acceptSharing:true});await call('teacher/member',teacher,{groupId:group.id,userId:u.userId,status:'approved'});}
 const config={groupId:group.id,title:'Actividad',caseIds:[cases[0].id,cases[1].id],maxAttempts:2,rubric:defaultRubric,allowHints:false};
 await call('teacher/activities',student,config,403);
 await call('teacher/activities',teacher,{...config,rubric:defaultRubric.map(r=>({...r,max:1}))},400);

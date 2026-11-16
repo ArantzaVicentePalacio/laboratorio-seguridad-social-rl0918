@@ -434,11 +434,11 @@ function downloadBlob(blob, name) {
 }
 function accountView() {
   const u = cloud.user;
-  return `<section class="page-intro"><span class="eyebrow">TU ESPACIO DE APRENDIZAJE</span><h1>Mi cuenta y mis grupos</h1><p>Elige práctica personal o participa en un aula docente. Cada espacio conserva su propio historial.</p></section>${!u ? `<section class="panel"><h2>Continúa desde cualquier dispositivo</h2><p>Entra con la misma cuenta ChatGPT en ordenador, móvil o tableta. La práctica sin cuenta permanece disponible con guardado en este navegador.</p><a class="btn" target="_top" href="/signin-with-chatgpt?return_to=%2Faula%2Findex.html%23cuenta">Entrar con ChatGPT</a></section>` : !(cloud.active || cloud.accountEnabled) ? `<section class="panel"><h2>Activar guardado personal</h2><p>Cuenta de acceso: <b>${esc(u.email)}</b>. Se guardarán tu nombre mostrado, progreso, borradores y respuestas. El historial personal no se muestra en el panel docente.</p><form id="activate-account"><label for="accountname">Nombre que aparecerá en tus solicitudes de grupo</label><input id="accountname" maxlength="120" value="${esc(u.name)}" required><p><a href="#privacidad">Consulta qué datos se conservan y quién puede verlos.</a></p><button>Activar mi espacio personal</button></form></section>` : `<div class="workspace"><section class="panel"><h2>Tu cuenta</h2><p><b>${esc(u.name)}</b><br>${esc(u.email)}</p><p>Los resultados de este espacio se guardan en el servidor. Para continuar en otro dispositivo, entra con esta misma cuenta.</p><div class="actions"><button id="refresh-cloud" class="secondary">Actualizar desde el servidor</button><a href="#progreso" class="btn">Ver mi progreso</a></div><h3>Historial anterior de este navegador</h3><p>Puedes incorporarlo una vez a tu práctica personal. Se identificará como importado y no formará parte del seguimiento de un grupo.</p><button id="import-local" class="secondary">Importar historial anterior</button><p id="import-result" role="status"></p>${cloud.isTeacher ? '<div class="notice">Tu cuenta tiene acceso al <a href="#docencia">panel docente</a>.</div>' : ""}<a target="_top" href="/signout-with-chatgpt?return_to=%2Faula%2Findex.html">Cerrar sesión</a></section><section class="panel"><h2>Incorporarme a un grupo</h2><p>Introduce el código facilitado por tu docente. La incorporación requiere su aceptación. Solo se compartirá la actividad que realices seleccionando ese aula; tu práctica personal anterior permanece separada.</p><form id="join-group"><label for="joincode">Código de grupo</label><input id="joincode" maxlength="30" autocomplete="off" required><button style="margin-top:16px">Solicitar incorporación</button></form><p id="join-result" role="status"></p><h3>Mis solicitudes</h3>${cloud.memberships.length ? cloud.memberships.map((m) => `<div class="membership"><b>${esc(m.name)}</b><span>${{ pending: "Pendiente de aceptación", approved: "Aceptada", rejected: "No aceptada" }[m.status] || esc(m.status)}${m.closed ? " · Grupo cerrado" : ""}</span></div>`).join("") : '<p class="muted">Todavía no perteneces a ningún grupo.</p>'}</section></div>`}<p><a href="#privacidad">Datos y privacidad</a></p>`;
+  return `<section class="page-intro"><span class="eyebrow">TU ESPACIO DE APRENDIZAJE</span><h1>Mi cuenta y mis grupos</h1><p>Elige práctica personal o participa en un aula docente. Cada espacio conserva su propio historial.</p></section>${!u ? `<section class="panel"><h2>Continúa desde cualquier dispositivo</h2><p>Entra con la misma cuenta ChatGPT en ordenador, móvil o tableta. La práctica sin cuenta permanece disponible con guardado en este navegador.</p><a class="btn" target="_top" href="/signin-with-chatgpt?return_to=%2Faula%2Findex.html%23cuenta">Entrar con ChatGPT</a></section>` : !(cloud.active || cloud.accountEnabled) ? `<section class="panel"><h2>Activar guardado personal</h2><p>Cuenta de acceso: <b>${esc(u.email)}</b>. Se guardarán tu nombre mostrado, progreso, borradores y respuestas. El historial personal no se muestra en el panel docente.</p><form id="activate-account"><label for="accountname">Nombre que aparecerá en tus solicitudes de grupo</label><input id="accountname" maxlength="120" value="${esc(u.name)}" required><p><a href="#privacidad">Consulta qué datos se conservan y quién puede verlos.</a></p><button>Activar mi espacio personal</button></form></section>` : `<div class="workspace"><section class="panel"><h2>Tu cuenta</h2><p><b>${esc(u.name)}</b><br>${esc(u.email)}</p><p>Los resultados de este espacio se guardan en el servidor. Para continuar en otro dispositivo, entra con esta misma cuenta.</p><div class="actions"><button id="refresh-cloud" class="secondary">Actualizar desde el servidor</button><a href="#progreso" class="btn">Ver mi progreso</a></div><h3>Historial anterior de este navegador</h3><p>Puedes incorporarlo una vez a tu práctica personal. Se identificará como importado y no formará parte del seguimiento de un grupo.</p><button id="import-local" class="secondary">Importar historial anterior</button><p id="import-result" role="status"></p>${cloud.isTeacher ? '<div class="notice"><b>Gestión de grupos disponible</b><p>Tu cuenta ya tiene habilitada la gestión de grupos. Puedes crear y administrar exclusivamente tus propios grupos. El laboratorio no verifica automáticamente tu condición docente.</p><a class="btn" href="#docencia">Crear o gestionar mis grupos</a></div>' : '<div class="notice"><b>¿Quieres organizar un grupo?</b><p>Puedes activar la gestión de grupos sin solicitar permiso. Esta activación no acredita tu condición docente ni te permite acceder a datos de grupos ajenos.</p><button type="button" id="enable-teacher" class="secondary">Activar gestión de mis grupos</button></div>'}<a target="_top" href="/signout-with-chatgpt?return_to=%2Faula%2Findex.html">Cerrar sesión</a></section><section class="panel"><h2>Incorporarme a un grupo</h2><p>Introduce el código que te han facilitado. Antes de pedir la incorporación verás el nombre de la persona responsable. El laboratorio no certifica su condición docente. Tu práctica personal anterior permanece separada.</p><form id="join-group"><label for="joincode">Código de grupo</label><input id="joincode" maxlength="30" autocomplete="off" required><div class="actions" style="margin-top:16px"><button type="button" id="preview-group" class="secondary">Comprobar el grupo y su responsable</button></div><div id="group-preview-info" role="status" aria-live="polite"></div><label id="sharing-label" hidden style="display:none;margin-top:14px"><input id="sharing-confirmation" type="checkbox"> He leído quién administra el grupo y entiendo que podrá ver mi nombre y correo, y, después de aceptarme, mis prácticas realizadas dentro de este grupo. Mi práctica personal permanecerá privada.</label><button id="send-group-request" disabled style="margin-top:16px">Solicitar incorporación</button></form><p id="join-result" role="status"></p><h3>Mis solicitudes</h3>${cloud.memberships.length ? cloud.memberships.map((m) => `<div class="membership"><b>${esc(m.name)}</b><span>${{ pending: "Pendiente de aceptación", approved: "Aceptada", rejected: "No aceptada" }[m.status] || esc(m.status)}${m.closed ? " · Grupo cerrado" : ""}</span></div>`).join("") : '<p class="muted">Todavía no perteneces a ningún grupo.</p>'}</section></div>`}<p><a href="#privacidad">Datos y privacidad</a></p>`;
 }
 function groupAccessView() {
   const approved = cloud.memberships.filter(g => g.status === "approved");
-  const intro = '<section class="page-intro"><a href="#escritorio">← Consola de gestión</a><h1>Grupo docente</h1><p>Tu docente podrá revisar las prácticas que registres dentro del grupo seleccionado.</p></section>';
+  const intro = '<section class="page-intro"><a href="#escritorio">← Consola de gestión</a><h1>Grupo docente</h1><p>La persona responsable del grupo podrá revisar las prácticas que registres allí. Su condición docente no está verificada por el laboratorio.</p></section>';
   if (!(cloud.accountEnabled || cloud.active)) return intro + '<section class="panel"><h2>Acceso al grupo</h2><p>Para solicitar la incorporación con el código de tu docente, primero necesitas una cuenta activa.</p><a class="btn" href="#cuenta">Acceder a mi cuenta</a></section>';
   const account = document.createElement("div");
   account.innerHTML = accountView();
@@ -465,7 +465,7 @@ function bindAccount() {
         notify(err.message);
       }
     };
-  if ($("enable-teacher")) $("enable-teacher").onclick = async () => {
+  if ($("#enable-teacher")) $("#enable-teacher").onclick = async () => {
     try {
       await api("teacher/enable", {});
       cloud.isTeacher = true;
@@ -473,27 +473,62 @@ function bindAccount() {
       route();
     } catch (e) { notify(e.message); }
   };
-  if ($("#join-group"))
+  if ($("#join-group")) {
+    let reviewedGroup = null;
+    const code = $("#joincode");
+    const info = $("#group-preview-info");
+    const consent = $("#sharing-confirmation");
+    const label = $("#sharing-label");
+    const send = $("#send-group-request");
+    function resetPreview() {
+      reviewedGroup = null;
+      consent.checked = false;
+      label.hidden = true;
+      label.style.display = "none";
+      send.disabled = true;
+      info.textContent = "";
+    }
+    code.addEventListener("input", resetPreview);
+    consent.addEventListener("change", () => { send.disabled = !(reviewedGroup && consent.checked); });
+    $("#preview-group").onclick = async () => {
+      resetPreview();
+      try {
+        const r = await api("group-preview?code=" + encodeURIComponent(code.value));
+        reviewedGroup = r;
+        // textContent evita interpretar como HTML el nombre declarado del grupo.
+        const title = document.createElement("p");
+        const strong = document.createElement("strong");
+        strong.textContent = r.name + " — Responsable: " + r.responsible;
+        title.appendChild(strong);
+        const notice = document.createElement("p");
+        notice.textContent = r.notice;
+        info.replaceChildren(title, notice);
+        label.hidden = false;
+        label.style.display = "block";
+      } catch (err) { info.textContent = err.message; }
+    };
     $("#join-group").onsubmit = async (e) => {
       e.preventDefault();
+      if (!reviewedGroup || !consent.checked) return;
       try {
-        const r = await api("join", { code: $("#joincode").value });
-        $("#join-result").textContent =
-          r.status === "approved"
-            ? "Ya estás aceptado en este grupo."
-            : "Solicitud registrada. Tu docente debe aceptarte.";
+        const r = await api("join", {
+          code: code.value,
+          previewGroupId: reviewedGroup.id,
+          acceptSharing: true
+        });
+        const message = r.status === "approved"
+          ? "Ya estás aceptado en este grupo."
+          : "Solicitud registrada. La persona responsable debe aceptarte.";
         const s = await api("session");
         cloud.memberships = s.groups;
         cloud.draw();
         route();
-        $("#join-result").textContent =
-          r.status === "approved"
-            ? "Ya estás aceptado en este grupo."
-            : "Solicitud registrada. Tu docente debe aceptarte.";
+        if ($("#join-result")) $("#join-result").textContent = message;
       } catch (err) {
-        $("#join-result").textContent = err.message;
+        if ($("#join-result")) $("#join-result").textContent = err.message;
       }
     };
+  }
   if ($("#refresh-cloud"))
     $("#refresh-cloud").onclick = async () => {
       try {
@@ -525,7 +560,7 @@ function bindAccount() {
     };
 }
 function privacyView() {
-  return `<section class="page-intro"><span class="eyebrow">DATOS Y PRIVACIDAD</span><h1>Tú eliges dónde practicar</h1></section><div class="panel"><h2>Práctica sin cuenta</h2><p>Los borradores y el progreso se guardan en este navegador. No se envían como historial personal al servidor ni al panel docente. No se sincronizan entre dispositivos.</p><h2>Cuenta personal</h2><p>El acceso usa la identificación de ChatGPT. Al activar el espacio se guardan el identificador de cuenta de este sitio, correo de acceso, nombre mostrado, borradores, respuestas, justificaciones, resultados, consultas de orientación registradas y fechas del servidor. No necesitas aportar DNI, NUSS ni otros identificadores reales para estas prácticas ficticias.</p><h2>Aula docente</h2><p>Al solicitar incorporación, la docente verá tu nombre y correo de cuenta para comprobar tu pertenencia a la asignatura. Solo después de la aceptación podrás registrar prácticas en ese grupo. La docente puede ver y exportar esas respuestas, resultados, justificaciones y ayudas registradas. Otros estudiantes no tienen acceso a ellas. La práctica personal y los registros importados no se comparten con el grupo.</p><h2>Alcance del seguimiento</h2><p>Los campos se validan en el servidor. Las consultas de orientación registradas no permiten determinar si se han usado ayudas externas. Las justificaciones libres no reciben calificación jurídica automática. Las actividades evaluables tienen configuración, entregas y rúbrica propias. Las calificaciones las introduce la docente y solo se muestran al estudiante cuando ella publica los resultados. Los resultados de práctica libre no se convierten automáticamente en calificaciones.</p><h2>Conservación y solicitudes</h2><p>Puedes exportar tu historial desde Mi progreso. El cierre de un grupo detiene nuevas incorporaciones y registros, pero no borra su historial. Para gestionar conservación, rectificación o supresión de datos del aula, contacta con la docente responsable: <a href="mailto:vicente@uji.es">vicente@uji.es</a>. El plazo de conservación y la utilización de esta plataforma para evaluación oficial deben concretarse con la Universidad antes de recoger datos académicos reales.</p><p><a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">Información sobre privacidad del proveedor de acceso y alojamiento</a></p></div>`;
+  return `<section class="page-intro"><span class="eyebrow">DATOS Y PRIVACIDAD</span><h1>Tú eliges dónde practicar</h1></section><div class="panel"><h2>Práctica sin cuenta</h2><p>Los borradores y el progreso se guardan en este navegador. No se envían como historial personal al servidor ni al panel docente. No se sincronizan entre dispositivos.</p><h2>Cuenta personal</h2><p>El acceso usa la identificación de ChatGPT. Al activar el espacio se guardan el identificador de cuenta de este sitio, correo de acceso, nombre mostrado, borradores, respuestas, justificaciones, resultados, consultas de orientación registradas y fechas del servidor. No necesitas aportar DNI, NUSS ni otros identificadores reales para estas prácticas ficticias.</p><h2>Aula docente</h2><p>Antes de solicitar incorporación, el laboratorio muestra el nombre declarado de la persona responsable del grupo, cuya condición docente no verifica automáticamente. Debes confirmar que conoces qué datos compartes. Al solicitar incorporación, esa persona verá tu nombre y correo de cuenta para comprobar tu pertenencia a la actividad. Solo después de la aceptación podrás registrar prácticas en ese grupo. La docente puede ver y exportar esas respuestas, resultados, justificaciones y ayudas registradas. Otros estudiantes no tienen acceso a ellas. La práctica personal y los registros importados no se comparten con el grupo. Si tienes dudas sobre la identidad del responsable, no solicites incorporarte y verifica el código por un canal institucional.</p><h2>Alcance del seguimiento</h2><p>Los campos se validan en el servidor. Las consultas de orientación registradas no permiten determinar si se han usado ayudas externas. Las justificaciones libres no reciben calificación jurídica automática. Las actividades evaluables tienen configuración, entregas y rúbrica propias. Las calificaciones las introduce la docente y solo se muestran al estudiante cuando ella publica los resultados. Los resultados de práctica libre no se convierten automáticamente en calificaciones.</p><h2>Conservación y solicitudes</h2><p>Puedes exportar tu historial desde Mi progreso. El cierre de un grupo detiene nuevas incorporaciones y registros, pero no borra su historial. Para gestionar conservación, rectificación o supresión de datos del aula, contacta con la docente responsable: <a href="mailto:vicente@uji.es">vicente@uji.es</a>. El plazo de conservación y la utilización de esta plataforma para evaluación oficial deben concretarse con la Universidad antes de recoger datos académicos reales.</p><p><a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">Información sobre privacidad del proveedor de acceso y alojamiento</a></p></div>`;
 }
 const teacherUI = {
   selected: "",
@@ -544,7 +579,7 @@ async function teacherView() {
     const r = await api("teacher/groups");
     teacherUI.groups = r.groups;
     $("#app").innerHTML =
-      `<section class="page-intro"><span class="eyebrow">RL0918 · SEGUIMIENTO FORMATIVO</span><h1>Panel docente</h1><p>Solicitudes, progreso y respuestas del alumnado aceptado. La práctica personal no aparece en este panel.</p></section><section class="panel"><h2>Mis grupos</h2><form id="new-group" class="group-create"><label for="group-name">Nombre del grupo y curso académico</label><input id="group-name" value="RL0918 · 2026–2027" maxlength="160" required><button>Crear grupo</button></form>${r.groups.length ? `<label for="teacher-group">Selecciona el grupo</label><select id="teacher-group"><option value="">Elige un grupo</option>${r.groups.map((g) => `<option value="${g.id}" ${g.id === teacherUI.selected ? "selected" : ""}>${esc(g.name)} · ${g.approved} aceptados · ${g.pending} pendientes${g.closed ? " · Cerrado" : ""}</option>`).join("")}</select>` : '<p class="muted">Crea el primer grupo para obtener su código de incorporación.</p>'}</section><div id="teacher-detail"></div>`;
+      `<section class="page-intro"><span class="eyebrow">RL0918 · SEGUIMIENTO FORMATIVO</span><h1>Panel docente</h1><p>Administra únicamente tus grupos. Tu condición docente no está verificada por esta plataforma; no debes atribuirte una acreditación institucional que no tengas. Solo verás las prácticas registradas voluntariamente dentro de tus grupos.</p></section><section class="panel"><h2>Mis grupos</h2><p class="muted">Puedes gestionar grupos sin autorización previa de la administradora. Tu identidad docente no se certifica automáticamente. Comprueba la identidad de quienes soliciten incorporarse y no utilices datos académicos oficiales sin autorización institucional.</p><form id="new-group" class="group-create"><label for="group-name">Nombre del grupo y curso académico</label><input id="group-name" value="RL0918 · 2026–2027" maxlength="160" required><button>Crear grupo</button></form>${r.groups.length ? `<label for="teacher-group">Selecciona el grupo</label><select id="teacher-group"><option value="">Elige un grupo</option>${r.groups.map((g) => `<option value="${g.id}" ${g.id === teacherUI.selected ? "selected" : ""}>${esc(g.name)} · ${g.approved} aceptados · ${g.pending} pendientes${g.closed ? " · Cerrado" : ""}</option>`).join("")}</select>` : '<p class="muted">Crea el primer grupo para obtener su código de incorporación.</p>'}</section><div id="teacher-detail"></div>`;
     $("#new-group").onsubmit = async (e) => {
       e.preventDefault();
       const btn = e.target.querySelector("button");
