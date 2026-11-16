@@ -65,6 +65,13 @@ assert(result.includes('no certifica su condición docente'));
 assert(!result.includes("<script>"));
 assert(result.includes("&lt;script&gt;"));
 assert(result.includes("Pendiente de aceptación"));
+vm.runInContext("cloud.isTeacher=true;", sandbox);
+const teacherResult = vm.runInContext("accountView()", sandbox);
+assert(teacherResult.includes("Gestión de grupos disponible"));
+assert(teacherResult.includes('href="#docencia"'));
+assert(teacherResult.includes("Crear o gestionar mis grupos"));
+assert(!teacherResult.includes('id="enable-teacher"'));
+vm.runInContext("cloud.isTeacher=false;", sandbox);
 vm.runInContext(
   "teacherUI.students=[{user_id:'a',name:'A',email:'a@example.invalid',status:'approved'}];teacherUI.data={attempts:[{id:'event',user_id:'a',case_id:'inscripcion',result:'Completado',answers:'{}',details:'[]',reflection:'Texto de prueba',created_at:'2026-11-13T10:00:00Z',guidance_views:0,name:'A',feedback:''}],guidance:[]};renderTeacherSummary();renderTeacherAttempts();",
   sandbox,
