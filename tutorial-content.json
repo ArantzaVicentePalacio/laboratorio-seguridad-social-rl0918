@@ -1,7 +1,7 @@
 {
   "student": {
     "title": "Tutorial del alumnado y de las personas practicantes",
-    "subtitle": "Acceder practicar y entregar actividades en Aula TGSS",
+    "subtitle": "Acceder, practicar, guardar el progreso y entregar actividades en el Laboratorio de Seguridad Social",
     "pages": [
       {
         "title": "Acceso y práctica libre",
@@ -9,29 +9,29 @@
           {
             "title": "1 Elige cómo quieres practicar",
             "paragraphs": [
-              "Sin cuenta puedes resolver los 210 supuestos y guardar el progreso en ese navegador. Con cuenta activa puedes continuar desde ordenador, móvil o tableta. Si perteneces a un grupo docente, su actividad se conserva por separado de tu práctica personal."
+              "El laboratorio reúne 385 supuestos: 210 de TGSS · Encuadramiento y 35 en cada uno de los otros cinco módulos (Delt@, CEPROSS, RED/SILTRA, SLD/Cotización y Mutuas). En Práctica local puedes practicar sin iniciar sesión; el progreso se conserva en este navegador. Con una cuenta de Google puedes sincronizar tu práctica personal entre dispositivos. La actividad de un grupo docente permanece separada."
             ]
           },
           {
-            "title": "2 Activa tu cuenta si quieres sincronizar",
+            "title": "2 Accede con Google para sincronizar",
             "steps": [
-              "Abre Mi cuenta y grupos y pulsa Entrar con ChatGPT. Utiliza siempre la misma cuenta en todos tus dispositivos.",
-              "Comprueba el correo de acceso y tu nombre mostrado. Pulsa Activar mi espacio personal.",
-              "Para continuar en otro dispositivo, abre la misma dirección e inicia sesión con esa cuenta. No necesitas instalar ninguna aplicación."
+              "Abre Mi cuenta y grupos y selecciona Cuenta personal o Continuar con Google cuando se solicite. Usa siempre la misma cuenta de Google en todos tus dispositivos.",
+              "Tras el acceso, comprueba tu nombre y la modalidad Cuenta personal. Si ya tienes una sesión iniciada, el laboratorio puede reconocerte automáticamente.",
+              "Para continuar en otro dispositivo, abre el mismo laboratorio e inicia sesión con la misma cuenta. No necesitas instalar ninguna aplicación."
             ]
           },
           {
             "title": "3 Incorpórate a tu grupo docente",
             "steps": [
-              "En Mi cuenta y grupos introduce el código facilitado por tu docente y pulsa Solicitar incorporación.",
-              "Espera a su aceptación. Conocer el código no equivale a estar admitido.",
-              "Después de la aceptación, recarga la página o pulsa Actualizar desde el servidor en Mi cuenta. Para registrar práctica formativa del grupo, selecciónalo en la barra superior. La práctica personal anterior no se comparte."
+              "En Mi cuenta y grupos introduce el código facilitado y pulsa Comprobar el grupo y su responsable.",
+              "Comprueba la identidad declarada de la persona responsable. El laboratorio no certifica automáticamente su condición docente. Acepta expresamente la información antes de pulsar Solicitar incorporación.",
+              "Espera a que la persona responsable acepte la solicitud. Conocer el código no significa estar admitido. Cuando te acepten, actualiza desde el servidor y selecciona el grupo para registrar práctica grupal. Tu práctica personal anterior permanece separada."
             ]
           },
           {
             "title": "4 Resuelve una práctica libre",
             "steps": [
-              "En Catálogo de expedientes elige una de las seis actividades. Cada una tiene 35 supuestos, ordenados de menor a mayor dificultad.",
+              "Desde los módulos o el catálogo de expedientes elige un supuesto: 210 corresponden a TGSS y 35 a cada uno de los otros cinco módulos. Las actividades presentan niveles progresivos de dificultad.",
               "Usa los filtros de dificultad, estado o búsqueda. Lee los hechos y documentos ficticios del expediente.",
               "Completa la ficha y pulsa Validar y revisar. Corrige los campos o decisiones que señale el aviso.",
               "Consulta Ver orientación si necesitas la norma, el artículo aplicable y la jurisprudencia incorporada. Revisa la ficha, confirma y pulsa Registrar práctica."
@@ -40,7 +40,7 @@
           {
             "title": "5 Consulta tu progreso",
             "paragraphs": [
-              "En Mi progreso puedes revisar resultados, incidencias, respuestas y comentarios docentes del espacio seleccionado. Puedes repetir prácticas y exportar el historial. El historial anterior de este navegador puede importarse una vez a tu cuenta desde Mi cuenta, seleccionando Práctica personal; figurará como importado sin verificación del servidor."
+              "En Mi progreso consulta resultados, incidencias, respuestas y, cuando proceda, comentarios docentes del espacio seleccionado. Puedes repetir prácticas y exportar el historial. Si tienes actividad antigua guardada en este navegador, la opción Importar historial anterior permite incorporarla a la práctica personal; figurará como importada y no pasará al seguimiento de grupos."
             ]
           }
         ]
@@ -75,7 +75,7 @@
           {
             "title": "9 Si surge un problema",
             "steps": [
-              "Sin conexión o con guardado pendiente, conserva esta pestaña y espera a que se confirme la sincronización antes de entregar o cambiar de dispositivo.",
+              "Si aparece Sin conexión, Failed to fetch o Guardado pendiente, comprueba la conexión y utiliza Reintentar cuando esté disponible. No envíes entregas ni cambies de dispositivo hasta que se confirme la sincronización.",
               "Si aparece un conflicto entre dispositivos, no supongas que el último dato ha sustituido al anterior. En práctica libre puedes cargar la versión del servidor; se descarga antes una copia local. En una actividad evaluable recarga y usa Recuperar copia local solo si deseas restaurar esa copia como nuevo borrador.",
               "Si no aparece tu grupo o actividad, comprueba la cuenta, la aceptación por tu docente y la publicación. Si el grupo, la actividad o el plazo están cerrados, consulta a tu docente."
             ]
@@ -83,7 +83,7 @@
           {
             "title": "10 Usa solo datos ficticios",
             "paragraphs": [
-              "No introduzcas tu DNI, NUSS, datos de empresas reales ni documentación personal en los supuestos. Las prácticas no se comunican a TGSS. La aplicación registra ayudas consultadas en el sitio, pero no puede conocer las ayudas externas. Los datos y accesos se explican en Datos y privacidad."
+              "Utiliza exclusivamente datos ficticios: no introduzcas DNI, NUSS, identificadores de empresas reales ni documentos personales. Este recurso es independiente y no tramita actuaciones ante la TGSS. Las ayudas consultadas dentro del laboratorio pueden quedar registradas; el sistema no puede conocer ayudas externas. Consulta Datos y privacidad antes de compartir información en un grupo."
             ]
           }
         ]
@@ -91,8 +91,8 @@
     ]
   },
   "teacher": {
-    "title": "Tutorial docente de Aula TGSS",
-    "subtitle": "Gestionar grupos actividades evaluables y corrección con rúbrica",
+    "title": "Tutorial docente del Laboratorio de Seguridad Social",
+    "subtitle": "Gestión de grupos, seguimiento de prácticas y evaluación con rúbrica",
     "pages": [
       {
         "title": "Preparar el aula y seguir la práctica",
@@ -100,17 +100,17 @@
           {
             "title": "1 Accede con tu cuenta docente",
             "steps": [
-              "Abre Aula TGSS y entra en Mi cuenta y grupos con la cuenta ChatGPT asociada a vicente@uji.es.",
-              "Activa Mi espacio personal si es la primera entrada. El enlace Panel docente se muestra para esa cuenta autorizada.",
-              "Mantén separadas la práctica personal y la actividad de tus grupos. La apertura pública del recurso no da acceso público a datos académicos."
+              "Abre el Laboratorio de Seguridad Social y entra en Mi cuenta y grupos con tu cuenta de Google. Cada cuenta autenticada puede crear sus propios grupos; el laboratorio no certifica la condición docente.",
+              "Pulsa Crear o gestionar mis grupos para abrir el Panel docente. No es necesario solicitar una autorización previa a la administradora.",
+              "Mantén separadas la práctica personal y la actividad grupal. Comprueba las obligaciones y autorizaciones institucionales antes de utilizar datos académicos oficiales."
             ]
           },
           {
             "title": "2 Crea el grupo de la asignatura",
             "steps": [
-              "En Panel docente escribe el nombre del grupo y el curso académico, por ejemplo RL0918 2026 2027, y pulsa Crear grupo.",
+              "En Panel docente escribe el nombre del grupo y el curso académico (por ejemplo, RL0918 · 2026–2027) y pulsa Crear grupo.",
               "Selecciona el grupo. Comparte su código de incorporación por el Aula Virtual o el canal docente habitual.",
-              "Comprueba el nombre y correo de las solicitudes contra tu listado de matrícula antes de Aceptar. El nombre es declarado por el usuario y su cuenta de acceso puede ser distinta del correo universitario."
+              "Comprueba la identidad de cada solicitante con los medios institucionales antes de aceptarlo. El nombre es declarado por el usuario y el correo de Google puede ser distinto del universitario."
             ]
           },
           {
@@ -187,8 +187,7 @@
           {
             "title": "9 Gestiona el plazo y el cierre",
             "paragraphs": [
-              "Puedes actualizar la fecha límite por separado y cerrar o reabrir entregas, siempre que el grupo esté abierto. Los cambios de estado y plazo quedan registrados. Si el plazo venció y no se admiten tardías, amplíalo antes de reabrir.",
-              "Desactivar orientación afecta a sus botones dentro de la entrega. El banco sigue abierto para autoaprendizaje; esta función no equivale a un examen vigilado ni impide otras consultas."
+              "Si no aparece Panel docente, comprueba que has iniciado sesión con Google y abre Mi cuenta y grupos → Crear o gestionar mis grupos. La gestión no exige autorización previa; cada responsable solo administra sus grupos. Si hay errores de guardado o de red, comprueba la conectividad y utiliza Reintentar antes de repetir una operación. El código del grupo no sustituye la comprobación de identidad de quien solicita incorporarse."
             ]
           }
         ]
