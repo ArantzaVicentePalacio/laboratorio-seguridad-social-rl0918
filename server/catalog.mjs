@@ -2510,6 +2510,65 @@ const mutuaCases = mutuaSpecs.map((s, i) => {
     legal:{references:[reference],application:s[1] + " La actuación que procede es «" + s[3] + "», dirigida a «" + s[2] + "». " + s[4] + ".",judgments:[],reviewed:"14/11/2026"}
   };
 });
+// Revisión jurídica docente de Mutuas (18/11/2026).
+// Solo se amplían fundamentos y fuentes: se preservan todos los identificadores,
+// opciones, respuestas y valores evaluados por validation.mjs.
+const mutuaLegalNotes = {
+  1: 'Ante una lesión grave, la asistencia urgente debe priorizarse. El volante es un instrumento administrativo y su ausencia no debe convertirse en obstáculo para una atención inmediata; después se comprobarán la cobertura y la comunicación empresarial.',
+  2: 'La entidad responsable se determina por la asociación y cobertura efectivamente formalizadas, no por publicidad comercial ni por el nombre de otra mutua.',
+  3: 'Deben distinguirse la asistencia y la emisión del parte médico, la comunicación empresarial del accidente con baja mediante PAT y la transmisión de datos económicos a la Seguridad Social por el canal aplicable.',
+  4: 'La ausencia de baja médica no elimina las obligaciones de registro y relación de accidentes sin baja cuando concurren los requisitos correspondientes.',
+  5: 'Extinguido el contrato durante una IT derivada de contingencia profesional, la prestación de IT continúa en la cuantía que tuviera reconocida hasta su extinción. El artículo 283.2 LGSS distingue este régimen del previsto para contingencias comunes; además, no se descuenta del desempleo el período de IT profesional posterior a la extinción contractual.',
+  6: 'Si la IT deriva de contingencias comunes y el contrato se extingue, la prestación económica se mantiene hasta el alta en cuantía equivalente a la prestación por desempleo, en los términos del artículo 283.1 LGSS. Debe dirigirse la solicitud a la entidad que cubra la prestación económica común en el caso.',
+  7: 'La cobertura económica de IT común asumida por la mutua determina la entidad gestora de pago directo en este supuesto. La extinción del contrato no cambia el origen común de la contingencia ni el régimen del artículo 283.1 LGSS.',
+  8: 'El circuito empresa-mutua no justifica transmitir historias clínicas completas a la empresa. Deben respetarse la confidencialidad médica y la minimización de la información necesaria para la gestión administrativa.',
+  10: 'En la IT de trabajo autónomo ha de comprobarse el cumplimiento de los requisitos propios del régimen y la documentación sobre situación de actividad, además de la entidad de cobertura.',
+  11: 'La determinación de contingencia es competencia del INSS (o ISM, si corresponde), según el artículo 6 del RD 1430/2009; la mutua puede intervenir e informar, pero no sustituye la resolución de la entidad gestora.',
+  12: 'El procedimiento de determinación de contingencia no debe confundirse con el procedimiento especial de revisión de un alta médica profesional; sus objetos y efectos son diferentes.',
+  13: 'El plazo para instar la revisión especial es de diez días hábiles siguientes a la notificación del alta médica de la mutua en un proceso profesional antes de 365 días. Se tramita ante la entidad gestora competente, conforme al artículo 4 del RD 1430/2009.',
+  14: 'La iniciación en plazo de la revisión especial suspende los efectos del alta y prolonga provisionalmente la IT profesional; la resolución final puede determinar prestaciones percibidas indebidamente, conforme al artículo 4 del RD 1430/2009.',
+  15: 'El interesado debe comunicar a la empresa que ha iniciado la revisión especial el mismo día de la presentación o el siguiente día hábil, según el artículo 4 del RD 1430/2009.',
+  16: 'La citación para reconocimiento debe comunicarse con una antelación mínima de cuatro días hábiles, informando de las consecuencias de no acudir sin justificación, conforme al artículo 9 del RD 625/2014.',
+  17: 'La incomparecencia a un reconocimiento correctamente citado permite la suspensión cautelar del subsidio desde el día siguiente a la cita, pero deben respetarse las garantías de notificación y justificación. No equivale automáticamente a una extinción definitiva.',
+  18: 'El interesado dispone de diez días hábiles desde la fecha fijada para el reconocimiento para justificar la incomparecencia, conforme al artículo 9 del RD 625/2014. La citación debe poder acreditarse; no basta una comunicación defectuosa.',
+  19: 'Si el facultativo del servicio público de salud desaconseja desplazarse por el estado clínico, la incomparecencia puede considerarse justificada. Procede revisar y rehabilitar el pago según el artículo 9 del RD 625/2014.',
+  20: 'Cuando la mutua gestiona la prestación económica de IT común, puede formular propuesta motivada de alta al servicio público de salud en los términos del artículo 6 del RD 625/2014, pero no sustituye la expedición del alta médica común por el órgano competente.',
+  21: 'El riesgo profesional durante el embarazo requiere evaluación específica, adaptación del puesto y, si fuera necesaria y posible, cambio a otro compatible. La suspensión del contrato es subsidiaria cuando estas medidas no resultan viables (artículo 26 LPRL).',
+  22: 'La certificación del riesgo exige acreditar las condiciones del puesto y la imposibilidad de adaptación o cambio en el expediente, no únicamente el embarazo como hecho biológico.',
+  23: 'No debe confundirse la patología clínica del embarazo con un riesgo laboral específico del puesto. El parte de baja por contingencia común corresponde al facultativo del servicio público de salud; si la prestación económica de IT común está cubierta por A, la mutua puede asumir su gestión económica, sin expedir por ello la baja médica común.',
+  24: 'La prestación por riesgo durante el embarazo no se reconoce simultáneamente con la IT: si la trabajadora está en IT, debe atenderse a las reglas de incompatibilidad y sucesión de situaciones previstas en el RD 295/2009.',
+  25: 'En lactancia natural la evaluación debe ser específica e individualizada respecto del puesto, exposición y circunstancias de la trabajadora. La falta de evaluación adecuada no puede perjudicar por sí sola su protección. Deben examinarse adaptación y cambio de puesto antes de la suspensión.',
+  26: 'Debe comprobarse qué entidad cubría las contingencias profesionales al iniciarse la suspensión, evitando atribuir automáticamente a una mutua posterior el pago de una prestación nacida con cobertura anterior.',
+  27: 'La solicitud de riesgo durante el embarazo se dirige a la entidad gestora o colaboradora que tenga asumida la cobertura de contingencias profesionales, conforme a la regulación aplicable.',
+  28: 'La baja en RETA, por sí sola, no acredita la situación legal de cese de actividad. Deben examinarse los requisitos y documentos específicos del artículo 330 y concordantes LGSS.',
+  29: 'Debe acreditarse la necesidad de cuidado directo, continuo y permanente con la documentación sanitaria procedente, la reducción de jornada y los requisitos de ambas personas progenitoras, conforme al RD 1148/2011 y la LGSS.',
+  30: 'La mutua aporta antecedentes y documentación del proceso, pero el reconocimiento y la resolución administrativa de la incapacidad permanente corresponden al INSS, conforme al RD 1300/1995.',
+  31: 'El PAT del accidente con baja no sustituye el circuito de datos económicos de IT ni las actuaciones sanitarias. Identifica cada obligación, sujeto y canal.',
+  32: 'Una revisión especial del alta médica de mutua y una determinación de contingencia no son procedimientos intercambiables. La actuación debe responder al acto que se impugna, sin confundir plazos y efectos.',
+  33: 'Una citación con solo dos días hábiles de antelación no cumple el mínimo de cuatro previsto en el artículo 9 del RD 625/2014. La falta de antelación constituye causa de justificación de incomparecencia.',
+  34: 'La evaluación preventiva específica y la búsqueda real de adaptación o cambio compatible preceden a la suspensión por riesgo durante el embarazo. La mera constatación del embarazo no basta para reconocer automáticamente la prestación.',
+  35: 'Extinguido el contrato durante IT común, la entidad de cobertura de esa contingencia —en el supuesto, el INSS— debe tramitar el pago directo, con las reglas del artículo 283.1 LGSS; no debe confundirse con la mutua que cubre contingencias profesionales.'
+};
+const mutuaKeyJudgments = {
+  18: [{kind:'Jurisprudencia',label:'STS 310/2016, de 20 de abril · ECLI:ES:TS:2016:2237',article:'Incomparecencia a reconocimiento y citación no recibida',url:'https://www.iberley.es/jurisprudencia/sentencia-social-n-310-2016-ts-sala-social-sec-1-rec-3585-2014-20-04-2016-47545346',rule:'La extinción por incomparecencia exige valorar la recepción efectiva de la citación y las circunstancias del caso.'}],
+  19: [{kind:'Jurisprudencia',label:'STS 470/2020, de 18 de junio · ECLI:ES:TS:2020:2156',article:'Notificación de citación y extinción de IT',url:'https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2020-00000001069',rule:'La falta de recepción acreditada de la citación impide equiparar automáticamente la ausencia a una incomparecencia injustificada.'}],
+  25: [
+    {kind:'Jurisprudencia',label:'TJUE, Otero Ramos, 19-10-2017, C-531/15',article:'Evaluación específica del riesgo durante la lactancia natural',url:'https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:62015CJ0531',rule:'La evaluación no suficientemente específica del puesto y de la situación de lactancia tiene relevancia en la tutela frente a la discriminación por razón de sexo.'},
+    {kind:'Jurisprudencia',label:'STS 667/2018, de 26 de junio (rcud. 1398/2016)',article:'Evaluación de riesgos durante la lactancia natural',url:'https://www.laboral-social.com/sites/laboral-social.com/files/NSJ058662.pdf',rule:'La evaluación de riesgos de lactancia debe atender a las circunstancias concretas del trabajo; referencia para el análisis docente, no solución automática de cualquier caso.'}
+  ]
+};
+for (const c of mutuaCases) {
+  const number = c.order;
+  const explanation = mutuaLegalNotes[number];
+  if (explanation) c.legal.application += ' Nota jurídica docente: ' + explanation;
+  if (mutuaKeyJudgments[number]) {
+    // La prueba automatizada exige que legal.references conserve solo URLs del BOE.
+    // Por ello las sentencias van en el campo específico legal.judgments.
+    c.legal.judgments.push(...mutuaKeyJudgments[number]);
+    c.legal.application += ' Jurisprudencia para profundizar: ' + mutuaKeyJudgments[number].map(j => j.label + ' (' + j.url + ')').join('; ') + '.';
+  }
+  c.legal.reviewed = '18/11/2026';
+}
 groups.mutua = "Mutua · Asistencia y prestaciones";
 cases.push(...mutuaCases);
 
