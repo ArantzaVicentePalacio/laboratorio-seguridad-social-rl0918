@@ -2550,12 +2550,37 @@ const mutuaLegalNotes = {
   35: 'Extinguido el contrato durante IT común, la entidad de cobertura de esa contingencia —en el supuesto, el INSS— debe tramitar el pago directo, con las reglas del artículo 283.1 LGSS; no debe confundirse con la mutua que cubre contingencias profesionales.'
 };
 const mutuaKeyJudgments = {
-  18: [{kind:'Jurisprudencia',label:'STS 310/2016, de 20 de abril · ECLI:ES:TS:2016:2237',article:'Incomparecencia a reconocimiento y citación no recibida',url:'https://www.iberley.es/jurisprudencia/sentencia-social-n-310-2016-ts-sala-social-sec-1-rec-3585-2014-20-04-2016-47545346',rule:'La extinción por incomparecencia exige valorar la recepción efectiva de la citación y las circunstancias del caso.'}],
-  19: [{kind:'Jurisprudencia',label:'STS 470/2020, de 18 de junio · ECLI:ES:TS:2020:2156',article:'Notificación de citación y extinción de IT',url:'https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2020-00000001069',rule:'La falta de recepción acreditada de la citación impide equiparar automáticamente la ausencia a una incomparecencia injustificada.'}],
-  25: [
-    {kind:'Jurisprudencia',label:'TJUE, Otero Ramos, 19-10-2017, C-531/15',article:'Evaluación específica del riesgo durante la lactancia natural',url:'https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:62015CJ0531',rule:'La evaluación no suficientemente específica del puesto y de la situación de lactancia tiene relevancia en la tutela frente a la discriminación por razón de sexo.'},
-    {kind:'Jurisprudencia',label:'STS 667/2018, de 26 de junio (rcud. 1398/2016)',article:'Evaluación de riesgos durante la lactancia natural',url:'https://www.laboral-social.com/sites/laboral-social.com/files/NSJ058662.pdf',rule:'La evaluación de riesgos de lactancia debe atender a las circunstancias concretas del trabajo; referencia para el análisis docente, no solución automática de cualquier caso.'}
-  ]
+  18: [{
+    kind: 'Jurisprudencia', label: 'STS 310/2016, de 20 de abril',
+    url: 'https://www.iberley.es/jurisprudencia/sentencia-social-n-310-2016-ts-sala-social-sec-1-rec-3585-2014-20-04-2016-47545346',
+    doctrine: 'La valoración de una incomparecencia requiere examinar si la citación fue efectivamente recibida y las circunstancias acreditadas.',
+    application: 'En el supuesto 18 debe comprobarse la citación, su recepción y la justificación presentada antes de decidir sobre la prestación.',
+    limits: 'El resultado depende de los hechos probados y del régimen jurídico aplicable a la citación concreta.',
+    source: 'STS 310/2016, 20-04-2016'
+  }],
+  19: [{
+    kind: 'Jurisprudencia', label: 'STS 470/2020, de 18 de junio',
+    url: 'https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2020-00000001069',
+    doctrine: 'La validez de la citación y la posibilidad real de conocerla son relevantes al aplicar las consecuencias de una incomparecencia.',
+    application: 'En el supuesto 19 es necesario valorar la justificación clínica y los requisitos de comunicación y notificación.',
+    limits: 'Una justificación médica no produce efectos automáticos sin comprobar los requisitos del procedimiento.',
+    source: 'STS 470/2020, 18-06-2020'
+  }],
+  25: [{
+    kind: 'Jurisprudencia', label: 'TJUE, Otero Ramos, 19 de octubre de 2017, C-531/15',
+    url: 'https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:62015CJ0531',
+    doctrine: 'La evaluación de riesgos durante la lactancia debe atender a las circunstancias específicas de la trabajadora y su puesto.',
+    application: 'En el supuesto 25 no basta una evaluación genérica; deben examinarse tareas, exposición, lactancia y posibles adaptaciones.',
+    limits: 'La sentencia no implica reconocimiento automático de la prestación en cualquier puesto; exige evaluación individualizada.',
+    source: 'TJUE, asunto C-531/15, Otero Ramos'
+  }, {
+    kind: 'Jurisprudencia', label: 'STS 667/2018, de 26 de junio',
+    url: 'https://www.laboral-social.com/sites/laboral-social.com/files/NSJ058662.pdf',
+    doctrine: 'La evaluación de riesgos durante la lactancia debe considerar la realidad concreta del trabajo y la exposición posible.',
+    application: 'Complementa el análisis del supuesto 25 sobre valoración individualizada, adaptación del puesto y eventual suspensión.',
+    limits: 'Su aplicación depende de la actividad y de la prueba de riesgos particulares para la madre o el lactante.',
+    source: 'Tribunal Supremo, Sala de lo Social, STS 667/2018'
+  }]
 };
 for (const c of mutuaCases) {
   const number = c.order;
